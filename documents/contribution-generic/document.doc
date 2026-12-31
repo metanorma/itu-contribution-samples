@@ -1,7 +1,7 @@
 MIME-Version: 1.0
-Content-Type: multipart/related; boundary="----=_NextPart_a4071dae.28f5.4c0c"
+Content-Type: multipart/related; boundary="----=_NextPart_08c97c10977d545d95"
 
-------=_NextPart_a4071dae.28f5.4c0c
+------=_NextPart_08c97c10977d545d95
 Content-ID: <document.htm>
 Content-Disposition: inline; filename="document.htm"
 Content-Type: text/html; charset="utf-8"
@@ -113,8 +113,8 @@ p.MsoNormal, li.MsoNormal, div.MsoNormal {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -132,8 +132,8 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph {
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -151,8 +151,8 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -170,8 +170,8 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -189,8 +189,8 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -204,7 +204,7 @@ p.MsoCommentText, li.MsoCommentText, div.MsoCommentText {
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -218,10 +218,10 @@ p.MsoHeader, li.MsoHeader, div.MsoHeader {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-          text-align:center;
+  text-align: center;
   font-size: 9pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -235,10 +235,10 @@ p.MsoHeaderLandscape, li.MsoHeaderLandscape, div.MsoHeaderLandscape {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-          text-align:center;
+  text-align: center;
   font-size: 9pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -258,7 +258,7 @@ p.MsoFooter, li.MsoFooter, div.MsoFooter {
   text-autospace: none;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -278,7 +278,7 @@ p.MsoFooterLandscape, li.MsoFooterLandscape, div.MsoFooterLandscape {
   text-autospace: none;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -301,8 +301,8 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   margin-left: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-bidi-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
@@ -426,9 +426,9 @@ p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -458,7 +458,7 @@ span.MsoPlaceholderText {
   mso-style-noshow: yes;
   mso-style-priority: 99;
   mso-style-unhide: no;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: "Times New Roman";
   mso-hansi-font-family: "Times New Roman";
   color: gray;
@@ -489,9 +489,9 @@ p.MsoRMPane, li.MsoRMPane, div.MsoRMPane {
   margin: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: SimSun;
   mso-fareast-theme-font: minor-fareast;
   mso-ansi-language: EN-GB;
@@ -536,12 +536,11 @@ h1, .h1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-          
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-font-kerning: 0pt;
@@ -572,12 +571,11 @@ p.supertitle {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-          
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -602,8 +600,8 @@ h1.Section3 {
   text-autospace: none;
   font-size: 14pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -628,10 +626,10 @@ p.h1Preface {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-font-kerning: 0pt;
@@ -663,8 +661,8 @@ h1.Annex, .h1Annex {
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -684,7 +682,7 @@ h1.Annex {
   mso-style-parent: "Heading 1";
   mso-style-link: "Heading 2 Char";
   mso-style-next: Normal;
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 39.7pt;
@@ -697,11 +695,11 @@ h1.Annex {
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   font-weight: bold;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-ansi-language: EN-GB;
@@ -717,7 +715,7 @@ h2, .h2 {
   mso-style-parent: "Heading 1";
   mso-style-link: "Heading 2 Char";
   mso-style-next: Normal;
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 39.7pt;
@@ -729,10 +727,10 @@ h2, .h2 {
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-ansi-language: EN-GB;
@@ -763,12 +761,12 @@ h3, .h3 {
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -800,12 +798,12 @@ h4, .h4 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -837,11 +835,11 @@ h5, .h5 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   font-weight: bold;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
@@ -873,13 +871,13 @@ h6, .h6 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -909,9 +907,9 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -938,9 +936,9 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -967,9 +965,9 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -991,9 +989,9 @@ p.MsoIndex1, li.MsoIndex1, div.MsoIndex1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1013,9 +1011,9 @@ p.MsoIndex2, li.MsoIndex2, div.MsoIndex2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1035,9 +1033,9 @@ p.MsoIndex3, li.MsoIndex3, div.MsoIndex3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1058,11 +1056,11 @@ p.MsoToc1, li.MsoToc1, div.MsoToc1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1085,11 +1083,11 @@ p.MsoToc2, li.MsoToc2, div.MsoToc2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1112,11 +1110,11 @@ p.MsoToc3, li.MsoToc3, div.MsoToc3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1137,11 +1135,11 @@ p.MsoToc4, li.MsoToc4, div.MsoToc4 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1162,11 +1160,11 @@ p.MsoToc5, li.MsoToc5, div.MsoToc5 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1187,11 +1185,11 @@ p.MsoToc6, li.MsoToc6, div.MsoToc6 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1212,11 +1210,11 @@ p.MsoToc7, li.MsoToc7, div.MsoToc7 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1237,11 +1235,11 @@ p.MsoToc8, li.MsoToc8, div.MsoToc8 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1262,11 +1260,11 @@ p.MsoToc9, li.MsoToc9, div.MsoToc9 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1299,11 +1297,11 @@ p.MsoFootnoteText, li.MsoFootnoteText, div.MsoFootnoteText {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 11.0pt;
+  font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1318,12 +1316,12 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   margin-bottom: 6pt;
   margin-left: 0cm;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1335,10 +1333,10 @@ span.Heading1Char {
   mso-style-parent: "";
   mso-style-link: "Heading 1";
   mso-ansi-font-size: 13pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1352,11 +1350,11 @@ span.Heading2Char {
   mso-style-locked: yes;
   mso-style-parent: "";
   mso-style-link: "Heading 2";
-  mso-ansi-font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  mso-ansi-font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1371,10 +1369,10 @@ span.Heading3Char {
   mso-style-parent: "";
   mso-style-link: "Heading 3";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1389,10 +1387,10 @@ span.Heading4Char {
   mso-style-parent: "";
   mso-style-link: "Heading 4";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1407,10 +1405,10 @@ span.Heading5Char {
   mso-style-parent: "";
   mso-style-link: "Heading 5";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1425,10 +1423,10 @@ span.Heading6Char {
   mso-style-parent: "";
   mso-style-link: "Heading 6";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1447,9 +1445,9 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-pagination: widow-orphan;
   font-size: 10pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1458,19 +1456,19 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-style-unhide: no;
   margin-top: 0in;
   margin-right: 0in;
-  margin-bottom: 12.0pt;
+  margin-bottom: 12pt;
   margin-left: 0in;
   text-align: left;
   page-break-after: avoid;
   mso-pagination: none;
   mso-hyphenate: none;
   mso-layout-grid-align: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   font-weight: bold;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-fareast-language: EN-US;
 }
 
@@ -1501,8 +1499,8 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   text-indent: 0cm;
   mso-ansi-font-size: 14pt;
   mso-bidi-font-size: 14pt;
-  font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1513,7 +1511,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1524,7 +1522,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1535,7 +1533,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1546,7 +1544,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1557,7 +1555,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1569,7 +1567,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l0:level8 {
   mso-level-reset-level: level2;
@@ -1579,7 +1577,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l0:level9 {
   mso-level-number-format: roman-lower;
@@ -1588,7 +1586,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1 {
   mso-list-id: 866942648;
@@ -1601,7 +1599,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 21.6pt;
   text-indent: -21.6pt;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1612,7 +1610,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1623,7 +1621,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1634,7 +1632,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1645,7 +1643,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1656,7 +1654,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1666,7 +1664,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1:level8 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8";
@@ -1674,7 +1672,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1:level9 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8.%9";
@@ -1682,7 +1680,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 /* ordered list */
 @list l2 {
@@ -1979,7 +1977,7 @@ table.MsoNormalTable {
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 ol {
@@ -2028,6 +2026,61 @@ p.Sourcecode .nb, p.Sourcecode .bp {
 }
 p.Sourcecode .nt {
   color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+p.Sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+p.Sourcecode .esc {
+  color: #009C00;
+}
+p.Sourcecode .m, p.Sourcecode .mb, p.Sourcecode .mf, p.Sourcecode .mh, p.Sourcecode .mi, p.Sourcecode .il, p.Sourcecode .mo, p.Sourcecode .mx, p.Sourcecode .l {
+  color: #C34E00;
+}
+p.Sourcecode .dl {
+  color: #009C00;
+}
+p.Sourcecode .n, p.Sourcecode .na, p.Sourcecode .nc, p.Sourcecode .nd, p.Sourcecode .ne, p.Sourcecode .nf, p.Sourcecode .fm, p.Sourcecode .ni, p.Sourcecode .nl, p.Sourcecode .nn, p.Sourcecode .no, p.Sourcecode .nx, p.Sourcecode .py, p.Sourcecode .nv, p.Sourcecode .vc, p.Sourcecode .vg, p.Sourcecode .vi, p.Sourcecode .vm {
+  color: #007575;
+}
+p.Sourcecode .o, p.Sourcecode .ow {
+  font-weight: bold;
+}
+p.Sourcecode .p, p.Sourcecode .pi, p.Sourcecode .g, p.Sourcecode .x {
+  color: #444444;
+}
+p.Sourcecode .ge {
+  font-style: italic;
+}
+p.Sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+p.Sourcecode .gs {
+  font-weight: bold;
+}
+p.Sourcecode .gh, p.Sourcecode .gu, p.Sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+p.Sourcecode .gd {
+  color: #FF0000;
+}
+p.Sourcecode .gi {
+  color: #009C00;
+}
+p.Sourcecode .gl, p.Sourcecode .go, p.Sourcecode .gt {
+  color: #808080;
+}
+p.Sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
 }
 
 
@@ -2107,8 +2160,8 @@ p.Sourcecode, li.Sourcecode, div.Sourcecode, pre.Sourcecode, pre {
   text-align: left;
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
-  font-size: 10.0pt;
-  font-family: "Courier New",monospace;
+  font-size: 10pt;
+  font-family: "Courier New", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -2125,8 +2178,8 @@ p.pseudocode, li.pseudocode, div.pseudocode {
   text-align: left;
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -2147,8 +2200,8 @@ p.annex_obligation, li.annex_obligation, div.annex_obligation {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
 }
@@ -2168,11 +2221,11 @@ p.Biblio, li.Biblio, div.Biblio, p.NormRef, li.NormRef, div.NormRef {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2180,7 +2233,7 @@ p.FigureTitle {
   mso-style-unhide: no;
   mso-style-qformat: yes;
   mso-style-parent: "";
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 0cm;
@@ -2191,11 +2244,11 @@ p.FigureTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2215,11 +2268,11 @@ p.SourceTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2239,11 +2292,11 @@ p.AdmonitionTitle, p.RecommendationTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2263,11 +2316,11 @@ p.TableTitle, p.ListTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2287,14 +2340,14 @@ p.Note, div.Note, li.Note {
   punctuation-wrap: simple;
   text-autospace: none;
   mso-bidi-font-size: 10pt;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Note, div.Note, li.Note {
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 p.TableFootnote, div.TableFootnote, li.TableFootnote {
@@ -2311,11 +2364,11 @@ p.TableFootnote, div.TableFootnote, li.TableFootnote {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 11.0pt;
+  font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2331,8 +2384,8 @@ p.FooterQP, li.FooterQP, div.FooterQP {
   text-autospace: none;
   font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -2350,8 +2403,8 @@ p.FooterQPLandscape, li.FooterQPLandscape, div.FooterQPLandscape {
   text-autospace: none;
   font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -2370,8 +2423,8 @@ p.FirstFooter, li.FirstFooter, div.FirstFooter {
   mso-pagination: widow-orphan;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2397,9 +2450,9 @@ p.ANNEX, li.ANNEX, div.ANNEX {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -2422,10 +2475,10 @@ p.Normalaftertitle, li.Normalaftertitle, div.Normalaftertitle {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2445,9 +2498,9 @@ p.BiblioTitle, li.BiblioTitle, div.BiblioTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2462,13 +2515,13 @@ p.Definition, li.Definition, div.Definition {
   margin-bottom: 6pt;
   margin-left: 0cm;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2490,9 +2543,9 @@ p.ForewordTitle, li.ForewordTitle, div.ForewordTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2516,9 +2569,9 @@ p.IntroTitle, li.IntroTitle, div.IntroTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   page-break-before: always;
@@ -2541,9 +2594,9 @@ p.TitlePageSubhead, li.TitlePageSubhead, div.TitlePageSubhead {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2556,15 +2609,15 @@ p.Terms, li.Terms, div.Terms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2576,15 +2629,15 @@ p.AltTerms, li.AltTerms, div.AltTerms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2596,15 +2649,15 @@ p.DeprecatedTerms, li.DeprecatedTerms, div.DeprecatedTerms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2618,16 +2671,16 @@ p.TermNum, li.TermNum, div.TermNum {
   margin-right: 0cm;
   margin-bottom: 0cm;
   margin-left: 0cm;
-  line-height: 12.0pt;
+  line-height: 12pt;
   text-align: justify;
   text-justify: inter-ideograph;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   tab-stops: 20.15pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2650,9 +2703,9 @@ p.zzContents, li.zzContents, div.zzContents {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2668,15 +2721,15 @@ p.zzCopyright, li.zzCopyright {
   margin-bottom: 6pt;
   margin-left: 14.2pt;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt 25.7pt 481.15pt;
   padding: 0cm;
   mso-padding-alt: 1pt 4pt 1pt 4pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2722,9 +2775,9 @@ p.zzSTDTitle, li.zzSTDTitle, div.zzSTDTitle {
   tab-stops: 20.15pt;
   font-size: 16pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2746,9 +2799,9 @@ p.zzSTDTitle1, li.zzSTDTitle1, div.zzSTDTitle1 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   text-align: left;
   font-weight: bold;
@@ -2771,9 +2824,9 @@ p.zzSTDTitle2, li.zzSTDTitle2, div.zzSTDTitle2 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   text-align: center;
@@ -2796,9 +2849,9 @@ p.zzSTDTitle3, li.zzSTDTitle3, div.zzSTDTitle3 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-style: italic;
   text-align: center;
@@ -2812,17 +2865,17 @@ p.Quote, li.Quote, div.Quote {
   margin-bottom: 0cm;
   margin-left: 36pt;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Quote, li.Quote {
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
 }
 
 p.QuoteAttribution {
@@ -2832,13 +2885,13 @@ p.QuoteAttribution {
   margin-right: 36pt;
   margin-bottom: 0cm;
   margin-left: 36pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2855,13 +2908,13 @@ p.Admonition, li.Admonition, div.Admonition {
   mso-border-themecolor: accent1;
   padding: 0cm;
   mso-padding-alt: 10pt 10pt 10pt 10pt;
-  mso-ascii-font-family: "Times New Roman",serif;
+  mso-ascii-font-family: "Times New Roman", serif;
   mso-ascii-theme-font: minor-latin;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-fareast-theme-font: minor-fareast;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-hansi-theme-font: minor-latin;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-bidi-theme-font: minor-bidi;
   color: #4472C4;
   mso-themecolor: accent1;
@@ -2869,8 +2922,8 @@ p.Admonition, li.Admonition, div.Admonition {
 }
 
 p.Admonition, li.Admonition {
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   font-style: italic;
 }
 
@@ -2886,7 +2939,7 @@ p.Code, li.Code, div.Code {
   tab-stops: 20.15pt;
   font-size: 9pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Courier New",monospace;
+  font-family: "Courier New", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Source Sans Pro";
   mso-ansi-language: EN-GB;
@@ -2906,11 +2959,11 @@ p.Formula, li.Formula, div.Formula {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2936,10 +2989,10 @@ p.enumlev1, li.enumlev1, div.enumlev1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2961,10 +3014,10 @@ p.enumlev2, li.enumlev2, div.enumlev2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2986,10 +3039,10 @@ p.enumlev3, li.enumlev3, div.enumlev3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -3008,8 +3061,8 @@ p.RecNo, li.RecNo, div.RecNo {
   text-autospace: none;
   font-size: 14pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -3018,13 +3071,13 @@ p.RecNo, li.RecNo, div.RecNo {
 
 p.boilerplateHdr {
   text-align: center;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   font-size: 11pt;
 }
 
 p.boilerplate {
-  font-family: "Times New Roman",serif;
-  font-size: 11.0pt;
+  font-family: "Times New Roman", serif;
+  font-size: 11pt;
   text-align: justify;
   margin-top: 6pt;
   margin-bottom: 0pt;
@@ -3032,7 +3085,7 @@ p.boilerplate {
 
 p.draftwarningHdr {
   text-align: center;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   font-weight: bold;
   font-size: 16pt;
   font-style: italic;
@@ -3066,12 +3119,8 @@ div.WordSection1 {
   margin: 54.45pt 54.45pt 54.45pt 54.45pt;
   mso-header-margin: 24.1pt;
   mso-footer-margin: 24.1pt;
-
   mso-page-numbers: 1;
-
-
   mso-title-page: yes;
-
   mso-even-header: url(cid:header.html) eh2;
   mso-header: url(cid:header.html) h2;
   mso-even-footer: url(cid:header.html) ef2;
@@ -3115,9 +3164,7 @@ div.WordSection2 {
   margin: 2cm 2cm 2cm 2cm;
   mso-header-margin: 1cm;
   mso-footer-margin: 1cm;
-
   mso-page-numbers: 1;
-
   mso-even-header: url(cid:header.html) eh2;
   mso-header: url(cid:header.html) h2;
   mso-even-footer: url(cid:header.html) ef3;
@@ -3174,8 +3221,8 @@ table.MsoISOTable, table.MsoISOTableBig {
   mso-yfti-tbllook: 480;
   mso-border-insideh: 0.75pt solid windowtext;
   mso-border-insidev: 0.75pt solid windowtext;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 table.MsoISOTable th, table.MsoISOTableBig th {
@@ -3196,7 +3243,7 @@ table.MsoNormalTable th, table.MsoNormalTable td {
 }
 
 table.MsoISOTable p, table.MsoISOTableBig p {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 table.MsoTableGrid {
@@ -3214,7 +3261,7 @@ table.MsoTableGrid {
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 div.formula, div.formula p {
@@ -3233,7 +3280,7 @@ body {
 
 .coverpage_techcommittee {
   text-align: center;
-  font-size: 12.0pt;
+  font-size: 12pt;
 }
 
 .coverpage_docstage {
@@ -3264,7 +3311,7 @@ a.TableFootnoteRef, span.TableFootnoteRef {
 }
 
 aside {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 .example-title {
@@ -3278,7 +3325,7 @@ p.example, li.example, div.example, td.example {
 
 p.example, li.example, td.example {
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 div.example {
@@ -3302,11 +3349,11 @@ div.example p.MsoListParagraph {
 }
 
 div.Note p.MsoListParagraph {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 div.Note span.stem {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 div.Note p.Sourcecode, div.Note pre.Sourcecode {
@@ -3315,13 +3362,13 @@ div.Note p.Sourcecode, div.Note pre.Sourcecode {
 }
 
 div.Note table.dl {
-  font-size: 11.0pt;
+  font-size: 11pt;
   margin-left: 1cm;
 }
 
 span.note_label, span.example_label, td.example_label, td.note_label {
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 table.dl {
@@ -3329,7 +3376,7 @@ table.dl {
   width: 95%;
   mso-table-layout-alt: auto;
   margin-right: 0cm;
-  margin-bottom: 11.0pt;
+  margin-bottom: 11pt;
   margin-left: 0cm;
 }
 
@@ -3346,11 +3393,11 @@ table.biblio td {
 
 </div>
       <div>
-        <a name="_04182154-0fce-8b34-3f99-f5a27c0cf6f5" id="_04182154-0fce-8b34-3f99-f5a27c0cf6f5"></a>
+        <a name="_08a6ef2a-c5fa-3637-c202-ef1b640113f6" id="_08a6ef2a-c5fa-3637-c202-ef1b640113f6"></a>
         <p class="h1Preface"></p>
         <div align="center" class="table_container">
           <table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;" width="100%">
-            <a name="_8356dbb5-8358-de30-9317-5e34cb9f4962" id="_8356dbb5-8358-de30-9317-5e34cb9f4962"></a>
+            <a name="_78794334-5f3e-0932-a6db-92f19830075c" id="_78794334-5f3e-0932-a6db-92f19830075c"></a>
             <colgroup>
               <col width="11.8%"/>
               <col width="41.2%"/>
@@ -3359,13 +3406,13 @@ table.biblio td {
             <thead>
               <tr>
                 <th rowspan="3" valign="top" style="font-weight:bold;border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:avoid;" width="11.8%">
-                  <img src="cid:9abf3d6f-1b12-4855-96cd-bdb35867a660.png" height="56" width="56"/>
+                  <img src="cid:e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png" height="56" width="56"/>
                 </th>
                 <td rowspan="3" valign="top" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:avoid;" width="41.2%"><p style="font-size:8pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid" class="MsoNormal">INTERNATIONAL TELECOMMUNICATION UNION</p>
 <p class="bureau_big" style="font-size:13pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid"><b>TELECOMMUNICATION</b><br/><b>STANDARDIZATION BUREAU</b><br/><b>OF ITU</b></p>
 <p style="font-size:10pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid" class="MsoNormal">STUDY PERIOD 2024&#x2013;2026</p></td>
                 <th valign="top" align="right" style="font-weight:bold;border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;" width="47.0%">
-                  <p style="font-size:16pt;;text-align: right;page-break-after:avoid" class="MsoNormal">SG 17-C3000</p>
+                  <p style="font-size:16pt;;text-align: right;page-break-after:avoid" class="MsoNormal">ITU-T SG 17-C3000</p>
                 </th>
               </tr>
               <tr>
@@ -3434,7 +3481,7 @@ Canada</td>
     <div class="WordSection3">
       <div>
         <a name="specific_contents" id="specific_contents"></a>
-        <h1>1.<span style="mso-tab-count:1">&#xA0; </span>Specific contents: could be introduction or something more substantive</h1>
+        <h1>1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Specific contents: could be introduction or something more substantive</h1>
         <p class="MsoNormal"><a name="_4b7c886a-3566-1da0-7015-c76c25ed93ed" id="_4b7c886a-3566-1da0-7015-c76c25ed93ed"></a>[Your text starts here.</p>
         <p class="MsoNormal"><a name="_cb19b076-50da-e24c-6428-3d2e4a2700de" id="_cb19b076-50da-e24c-6428-3d2e4a2700de"></a>Before submitting this document:</p>
         <div class="ul_wrap"><p style="mso-list:l3 level1 lfo1;" class="MsoListParagraphCxSpFirst"><a name="_a5bf6359-1ce2-2e9f-6087-01f79a6e0dc7" id="_a5bf6359-1ce2-2e9f-6087-01f79a6e0dc7"></a>Update the information in the document attributes: document number (n), Question(s), source, title, contact information and abstract.
@@ -3483,7 +3530,7 @@ Canada</td>
         </div>
         <div class="figure"><a name="_57ffffbf-fc45-f84f-a7c7-5cc6caf864fd" id="_57ffffbf-fc45-f84f-a7c7-5cc6caf864fd"></a>
 
-<p class="figure" style="page-break-after:avoid;"><img src="cid:42f90a30-87cb-44f5-a45d-0b603858aba0.png" height="179" width="443"/></p><p class="FigureTitle" style="text-align:center;">Figure 1&#xA0;&#x2014; Example of a figure</p></div>
+<p class="figure" style="page-break-after:avoid;"><img src="cid:91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png" height="179" width="443"/></p><p class="FigureTitle" style="text-align:center;">Figure 1&#xA0;&#x2014; Example of a figure</p></div>
       </div>
       <p class="MsoNormal">
         <br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
@@ -3524,7 +3571,7 @@ Canada</td>
 </html>
 
 
-------=_NextPart_a4071dae.28f5.4c0c
+------=_NextPart_08c97c10977d545d95
 Content-ID: <filelist.xml>
 Content-Disposition: inline; filename="filelist.xml"
 Content-Transfer-Encoding: base64
@@ -3533,233 +3580,15 @@ Content-Type: application/xml
 PHhtbCB4bWxuczpvPSJ1cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTpvZmZpY2UiPgog
 ICAgICAgIDxvOk1haW5GaWxlIEhSZWY9Ii4uLy9fX3cvaXR1LWNvbnRyaWJ1dGlvbi1zYW1wbGVz
 L2l0dS1jb250cmlidXRpb24tc2FtcGxlcy9fc2l0ZS9kb2N1bWVudHMvY29udHJpYnV0aW9uLWdl
-bmVyaWMvZG9jdW1lbnQuaHRtIi8+ICA8bzpGaWxlIEhSZWY9IjQyZjkwYTMwLTg3Y2ItNDRmNS1h
-NDVkLTBiNjAzODU4YWJhMC5wbmciLz4KICA8bzpGaWxlIEhSZWY9IjlhYmYzZDZmLTFiMTItNDg1
-NS05NmNkLWJkYjM1ODY3YTY2MC5wbmciLz4KICA8bzpGaWxlIEhSZWY9ImZpbGVsaXN0LnhtbCIv
-PgogIDxvOkZpbGUgSFJlZj0iaGVhZGVyLmh0bWwiLz4KPC94bWw+Cg==
+bmVyaWMvZG9jdW1lbnQuaHRtIi8+ICA8bzpGaWxlIEhSZWY9IjkxYWQ2MmNlYzM0NzE0OTZhNjY1
+ZTdjYjcyMGU0MDIwYzNiNDRhOTUwN2ZmYzNmNGIxNDRhMWJjNDg3OTY3OTkucG5nIi8+CiAgPG86
+RmlsZSBIUmVmPSJlMmRiMzY1NjU4ODhhMzBkMzhlMzU5OWQ3ZTAzMDc3YmE0M2RiMjEzZjMyMTZh
+MDI1NDlhMDY2MWYxNTlhMWI4LnBuZyIvPgogIDxvOkZpbGUgSFJlZj0iZmlsZWxpc3QueG1sIi8+
+CiAgPG86RmlsZSBIUmVmPSJoZWFkZXIuaHRtbCIvPgo8L3htbD4K
 
-------=_NextPart_a4071dae.28f5.4c0c
-Content-ID: <9abf3d6f-1b12-4855-96cd-bdb35867a660.png>
-Content-Disposition: inline; filename="9abf3d6f-1b12-4855-96cd-bdb35867a660.png"
-Content-Transfer-Encoding: base64
-Content-Type: image/png
-
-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
-
-------=_NextPart_a4071dae.28f5.4c0c
-Content-ID: <header.html>
-Content-Disposition: inline; filename="header.html"
-Content-Transfer-Encoding: base64
-Content-Type: text/html; charset="utf-8"
-
-PGh0bWwgeG1sbnM6dj0idXJuOnNjaGVtYXMtbWljcm9zb2Z0LWNvbTp2bWwiDQp4bWxuczpvPSJ1
-cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTpvZmZpY2UiDQp4bWxuczp3PSJ1cm46c2No
-ZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTp3b3JkIg0KeG1sbnM6bT0iaHR0cDovL3NjaGVtYXMu
-bWljcm9zb2Z0LmNvbS9vZmZpY2UvMjAwNC8xMi9vbW1sIg0KeG1sbnM6bXY9Imh0dHA6Ly9tYWNW
-bWxTY2hlbWFVcmkiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy9UUi9SRUMtaHRtbDQwIj4NCg0K
-PGhlYWQ+DQo8bWV0YSBuYW1lPVRpdGxlIGNvbnRlbnQ9IiI+DQo8bWV0YSBuYW1lPUtleXdvcmRz
-IGNvbnRlbnQ9IiI+DQo8bWV0YSBodHRwLWVxdWl2PUNvbnRlbnQtVHlwZSBjb250ZW50PSJ0ZXh0
-L2h0bWw7IGNoYXJzZXQ9dXRmLTgiPg0KPG1ldGEgbmFtZT1Qcm9nSWQgY29udGVudD1Xb3JkLkRv
-Y3VtZW50Pg0KPG1ldGEgbmFtZT1HZW5lcmF0b3IgY29udGVudD0iTWljcm9zb2Z0IFdvcmQgMTUi
-Pg0KPG1ldGEgbmFtZT1PcmlnaW5hdG9yIGNvbnRlbnQ9Ik1pY3Jvc29mdCBXb3JkIDE1Ij4NCjxs
-aW5rIGlkPU1haW4tRmlsZSByZWw9TWFpbi1GaWxlIGhyZWY9Ii4uLy9fX3cvaXR1LWNvbnRyaWJ1
-dGlvbi1zYW1wbGVzL2l0dS1jb250cmlidXRpb24tc2FtcGxlcy9fc2l0ZS9kb2N1bWVudHMvY29u
-dHJpYnV0aW9uLWdlbmVyaWMvZG9jdW1lbnQuaHRtbCI+DQo8IS0tW2lmIGd0ZSBtc28gOV0+PHht
-bD4NCiA8bzpzaGFwZWRlZmF1bHRzIHY6ZXh0PSJlZGl0IiBzcGlkbWF4PSIyMDQ5Ii8+DQo8L3ht
-bD48IVtlbmRpZl0tLT4NCjwvaGVhZD4NCg0KPGJvZHkgbGFuZz1FTiBsaW5rPWJsdWUgdmxpbms9
-IiM5NTRGNzIiPg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpmb290bm90ZS1zZXBhcmF0b3In
-IGlkPWZzPg0KDQo8cCBjbGFzcz1Nc29Ob3JtYWwgc3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21h
-cmdpbi1ib3R0b206LjAwMDFwdDtsaW5lLWhlaWdodDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1H
-Qj48c3BhbiBzdHlsZT0nbXNvLXNwZWNpYWwtY2hhcmFjdGVyOmZvb3Rub3RlLXNlcGFyYXRvcic+
-PCFbaWYgIXN1cHBvcnRGb290bm90ZXNdPg0KDQo8aHIgYWxpZ249bGVmdCBzaXplPTEgd2lkdGg9
-IjMzJSI+DQoNCjwhW2VuZGlmXT48L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYg
-c3R5bGU9J21zby1lbGVtZW50OmZvb3Rub3RlLWNvbnRpbnVhdGlvbi1zZXBhcmF0b3InIGlkPWZj
-cz4NCg0KPHAgY2xhc3M9TXNvTm9ybWFsIHN0eWxlPSdtYXJnaW4tYm90dG9tOjBjbTttYXJnaW4t
-Ym90dG9tOi4wMDAxcHQ7bGluZS1oZWlnaHQ6DQpub3JtYWwnPjxzcGFuIGxhbmc9RU4tR0I+PHNw
-YW4gc3R5bGU9J21zby1zcGVjaWFsLWNoYXJhY3Rlcjpmb290bm90ZS1jb250aW51YXRpb24tc2Vw
-YXJhdG9yJz48IVtpZiAhc3VwcG9ydEZvb3Rub3Rlc10+DQoNCjxociBhbGlnbj1sZWZ0IHNpemU9
-MT4NCg0KPCFbZW5kaWZdPjwvc3Bhbj48L3NwYW4+PC9wPg0KDQo8L2Rpdj4NCg0KPGRpdiBzdHls
-ZT0nbXNvLWVsZW1lbnQ6ZW5kbm90ZS1zZXBhcmF0b3InIGlkPWVzPg0KDQo8cCBjbGFzcz1Nc29O
-b3JtYWwgc3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21hcmdpbi1ib3R0b206LjAwMDFwdDtsaW5l
-LWhlaWdodDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLXNwZWNp
-YWwtY2hhcmFjdGVyOmZvb3Rub3RlLXNlcGFyYXRvcic+PCFbaWYgIXN1cHBvcnRGb290bm90ZXNd
-Pg0KDQo8aHIgYWxpZ249bGVmdCBzaXplPTEgd2lkdGg9IjMzJSI+DQoNCjwhW2VuZGlmXT48L3Nw
-YW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYgc3R5bGU9J21zby1lbGVtZW50OmVuZG5v
-dGUtY29udGludWF0aW9uLXNlcGFyYXRvcicgaWQ9ZWNzPg0KDQo8cCBjbGFzcz1Nc29Ob3JtYWwg
-c3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21hcmdpbi1ib3R0b206LjAwMDFwdDtsaW5lLWhlaWdo
-dDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLXNwZWNpYWwtY2hh
-cmFjdGVyOmZvb3Rub3RlLWNvbnRpbnVhdGlvbi1zZXBhcmF0b3InPjwhW2lmICFzdXBwb3J0Rm9v
-dG5vdGVzXT4NCg0KPGhyIGFsaWduPWxlZnQgc2l6ZT0xPg0KDQo8IVtlbmRpZl0+PC9zcGFuPjwv
-c3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpoZWFkZXInIGlk
-PWVoMT4NCg0KPHAgY2xhc3M9TXNvSGVhZGVyIGFsaWduPWxlZnQgc3R5bGU9J3RleHQtYWxpZ246
-bGVmdDtsaW5lLWhlaWdodDoxMi4wcHQ7DQptc28tbGluZS1oZWlnaHQtcnVsZTpleGFjdGx5Jz48
-c3BhbiBsYW5nPUVOLUdCPjwvc3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28t
-ZWxlbWVudDpoZWFkZXInIGlkPWgxPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXIgc3R5bGU9J21hcmdp
-bi1ib3R0b206MTguMHB0Jz48c3BhbiBsYW5nPUVOLUdCDQpzdHlsZT0nZm9udC1zaXplOjEwLjBw
-dDttc28tYmlkaS1mb250LXNpemU6MTEuMHB0O2ZvbnQtd2VpZ2h0Om5vcm1hbCc+DQo8L3NwYW4+
-PHNwYW4gbGFuZz1FTi1HQg0Kc3R5bGU9J2ZvbnQtd2VpZ2h0Om5vcm1hbCc+PG86cD48L286cD48
-L3NwYW4+PC9wPg0KDQo8L2Rpdj4NCg0KPGRpdiBzdHlsZT0nbXNvLWVsZW1lbnQ6Zm9vdGVyJyBp
-ZD1lZjE+DQoNCjxwIGNsYXNzPU1zb0Zvb3RlciBzdHlsZT0nbWFyZ2luLXRvcDoxMi4wcHQ7bGlu
-ZS1oZWlnaHQ6MTIuMHB0O21zby1saW5lLWhlaWdodC1ydWxlOg0KZXhhY3RseSc+PC9wPg0KDQo8
-L2Rpdj4NCg0KPGRpdiBzdHlsZT0nbXNvLWVsZW1lbnQ6aGVhZGVyJyBpZD1laDI+DQoNCjxwIGNs
-YXNzPU1zb0hlYWRlcj48c3BhbiBsYW5nPUVOLUdCPi0gPC9zcGFuPjwhLS1baWYgc3VwcG9ydEZp
-ZWxkc10+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWJl
-Z2luJz48L3NwYW4+PHNwYW4NCnN0eWxlPSdtc28tc3BhY2VydW46eWVzJz7CoDwvc3Bhbj5QQUdF
-PHNwYW4gc3R5bGU9J21zby1zcGFjZXJ1bjp5ZXMnPsKgIDwvc3Bhbj5cKg0KTUVSR0VGT1JNQVQg
-PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLXNlcGFyYXRvcic+PC9zcGFuPjwvc3Bhbj48
-IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnll
-cyc+Mjwvc3Bhbj48L3NwYW4+PCEtLVtpZiBzdXBwb3J0RmllbGRzXT48c3Bhbg0KbGFuZz1FTi1H
-Qj48c3BhbiBzdHlsZT0nbXNvLWVsZW1lbnQ6ZmllbGQtZW5kJz48L3NwYW4+PC9zcGFuPjwhW2Vu
-ZGlmXS0tPjxzcGFuDQpsYW5nPUVOLUdCPiAtPC9zcGFuPjwvcD4NCg0KPHAgY2xhc3M9TXNvSGVh
-ZGVyPjxzcGFuIGxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1uby1wcm9vZjp5ZXMnPlNHIDE3
-LUMzMDAwPC9zcGFuPjwvc3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxl
-bWVudDpoZWFkZXInIGlkPWVoMmw+DQoNCjxwIGNsYXNzPU1zb0hlYWRlcj48c3BhbiBsYW5nPUVO
-LUdCPi0gPC9zcGFuPjwhLS1baWYgc3VwcG9ydEZpZWxkc10+PHNwYW4NCmxhbmc9RU4tR0I+PHNw
-YW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWJlZ2luJz48L3NwYW4+PHNwYW4NCnN0eWxlPSdt
-c28tc3BhY2VydW46eWVzJz7CoDwvc3Bhbj5QQUdFPHNwYW4gc3R5bGU9J21zby1zcGFjZXJ1bjp5
-ZXMnPsKgIDwvc3Bhbj5cKg0KTUVSR0VGT1JNQVQgPHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZp
-ZWxkLXNlcGFyYXRvcic+PC9zcGFuPjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1H
-Qj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnllcyc+Mjwvc3Bhbj48L3NwYW4+PCEtLVtpZiBz
-dXBwb3J0RmllbGRzXT48c3Bhbg0KbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLWVsZW1lbnQ6
-ZmllbGQtZW5kJz48L3NwYW4+PC9zcGFuPjwhW2VuZGlmXS0tPjxzcGFuDQpsYW5nPUVOLUdCPiAt
-PC9zcGFuPjwvcD4NCjxwIGNsYXNzPU1zb0hlYWRlcj48c3BhbiBsYW5nPUVOLUdCPjxzcGFuIHN0
-eWxlPSdtc28tbm8tcHJvb2Y6eWVzJz5TRyAxNy1DMzAwMDwvc3Bhbj48L3NwYW4+PC9wPg0KDQoN
-CjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpoZWFkZXInIGlkPWgyPg0KDQo8cCBj
-bGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFuZz1FTi1HQj4tIDwvc3Bhbj48IS0tW2lmIHN1cHBvcnRG
-aWVsZHNdPjxzcGFuDQpsYW5nPUVOLUdCPjxzcGFuIHN0eWxlPSdtc28tZWxlbWVudDpmaWVsZC1i
-ZWdpbic+PC9zcGFuPjxzcGFuDQpzdHlsZT0nbXNvLXNwYWNlcnVuOnllcyc+wqA8L3NwYW4+UEFH
-RTxzcGFuIHN0eWxlPSdtc28tc3BhY2VydW46eWVzJz7CoCA8L3NwYW4+XCoNCk1FUkdFRk9STUFU
-IDxzcGFuIHN0eWxlPSdtc28tZWxlbWVudDpmaWVsZC1zZXBhcmF0b3InPjwvc3Bhbj48L3NwYW4+
-PCFbZW5kaWZdLS0+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1uby1wcm9vZjp5
-ZXMnPjI8L3NwYW4+PC9zcGFuPjwhLS1baWYgc3VwcG9ydEZpZWxkc10+PHNwYW4NCmxhbmc9RU4t
-R0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWVuZCc+PC9zcGFuPjwvc3Bhbj48IVtl
-bmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1HQj4gLTwvc3Bhbj48L3A+DQo8cCBjbGFzcz1Nc29IZWFk
-ZXI+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnllcyc+U0cgMTct
-QzMwMDA8L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYgc3R5bGU9J21zby1lbGVt
-ZW50OmhlYWRlcicgaWQ9aDJsPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFuZz1FTi1H
-Qj4tIDwvc3Bhbj48IS0tW2lmIHN1cHBvcnRGaWVsZHNdPjxzcGFuDQpsYW5nPUVOLUdCPjxzcGFu
-IHN0eWxlPSdtc28tZWxlbWVudDpmaWVsZC1iZWdpbic+PC9zcGFuPjxzcGFuDQpzdHlsZT0nbXNv
-LXNwYWNlcnVuOnllcyc+wqA8L3NwYW4+UEFHRTxzcGFuIHN0eWxlPSdtc28tc3BhY2VydW46eWVz
-Jz7CoCA8L3NwYW4+XCoNCk1FUkdFRk9STUFUIDxzcGFuIHN0eWxlPSdtc28tZWxlbWVudDpmaWVs
-ZC1zZXBhcmF0b3InPjwvc3Bhbj48L3NwYW4+PCFbZW5kaWZdLS0+PHNwYW4NCmxhbmc9RU4tR0I+
-PHNwYW4gc3R5bGU9J21zby1uby1wcm9vZjp5ZXMnPjI8L3NwYW4+PC9zcGFuPjwhLS1baWYgc3Vw
-cG9ydEZpZWxkc10+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZp
-ZWxkLWVuZCc+PC9zcGFuPjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1HQj4gLTwv
-c3Bhbj48L3A+DQo8cCBjbGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHls
-ZT0nbXNvLW5vLXByb29mOnllcyc+U0cgMTctQzMwMDA8L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9k
-aXY+DQoNCjxkaXYgc3R5bGU9J21zby1lbGVtZW50OmhlYWRlcicgaWQ9ZmgyPg0KDQo8cCBjbGFz
-cz1Nc29IZWFkZXI+PC9wPg0KDQo8L2Rpdj4NCg0KPGRpdiBzdHlsZT0nbXNvLWVsZW1lbnQ6aGVh
-ZGVyJyBpZD1maDJsPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXI+PC9wPg0KDQo8L2Rpdj4NCg0KDQoN
-Cg0KPC9ib2R5Pg0KDQo8L2h0bWw+DQo=
-
-------=_NextPart_a4071dae.28f5.4c0c
-Content-ID: <42f90a30-87cb-44f5-a45d-0b603858aba0.png>
-Content-Disposition: inline; filename="42f90a30-87cb-44f5-a45d-0b603858aba0.png"
+------=_NextPart_08c97c10977d545d95
+Content-ID: <91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png>
+Content-Disposition: inline; filename="91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png"
 Content-Transfer-Encoding: base64
 Content-Type: image/png
 
@@ -3890,4 +3719,223 @@ F5RuZy7v2rWrmj3bGz7lwGn6EL7GsBrDHLncrgqlW4xv6ZNxxncnPTvunlmwYMHU0q2YiKQr9uZL
 e/M56QfjW/pkXPE9cllGF5QPxQcGtNNAkC7Bl/CprMuYx+fwPekX41v6Zlzx3dk1OxERkZmKA+4i
 IlI8ip2IiBROVf0fjT1i0atuqRkAAAAASUVORK5CYII=
 
-------=_NextPart_a4071dae.28f5.4c0c--
+------=_NextPart_08c97c10977d545d95
+Content-ID: <e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png>
+Content-Disposition: inline; filename="e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png"
+Content-Transfer-Encoding: base64
+Content-Type: image/png
+
+iVBORw0KGgoAAAANSUhEUgAAAGoAAAB0CAYAAABt/ad8AAAACXBIWXMAABcSAAAXEgFnn9JSAAAX
+OElEQVR4nO2deZgV1ZnGf5dFpKUFWkQNKrjgAqKoRAITBTGASkTFbWKEcYsOIaAYNYwmzkQRE50Y
+xX0FBeMwCkIQZSJuiYqiiAFBwVYwzSKggMgmCHf+eKv6Vp06Vbfq3rqXZqbf5+mnb+2n6jvn2893
+MtlslnrUfTQCOLTdQUmuaQzsCXxVigbVI4jqJYtpUMB124AOwCEpt6ceESiEUABfA2em2ZB6RKNQ
+Qs0FDgAuT7Et9YhAoYQCeBwYBDRLqS31iEAxhJoHLAPGpNSWekSgGEIBDAdOBX6UQlvqEYFiCfUF
+MA54JoW21CMCxRIK4FqgBXBvCveqRwjSINQm4FZgCHBcCverhwVpEApEKIDJKd2vHgYapXSfzcB1
+wB2IaDemdF8b2gGHAgcC3wP2AVoDzYEKoIlz3rdotK8FViN5uhz4B1Dt/N9lkMlms0l9fWHYHViJ
+/IDdgZkp3fME4GTg+8CxiDhpoAaYA8wCXgXeA7amdO9UUb1kcaqEArgKuAtYBBxe4D2qgHOAAYhA
+TaJPTw2bgRnAROA5YH2ZnpsXhTplo3A3sBg4DBEsCc4DXkFe+YeRfVYuIgE0Bc4AxiJ2+SLQv4zP
+j0TaIwrgX4EHnN/9gBcizt0LGc0/B1omfM4GxL5qgFVoBGwGvnOON0QfvxlilycgOZYUq5DpcTc7
+aZSVgvW5+Ag4Agnw9uijetEauBm4Mub9vkQy7+9IrnyIlIEtCdvVGxgB9HK2H3baeVKMa7OIWL8F
+1iV8blEoJaEuBJ5yfv8X8BPndxPgNjSK8mEeMAmYhgR9mqHoI4EpyFfZG43C/sC/IC6Qj+WOBP4d
+2JFim0JRSkIBvA10dX5fiEbAy0R/hGWolz/m/C4l3M60FuiLZGMDxDKPAc5HCk0m5PqNwCWUwX1W
+akL1Bv7i/N6OXjhMeXkeGAosMfZXILtpH+SmaopSAXYgtvcNYotLEZvNh6uA24HdnGveR9rp4cjG
+augcm+Uc+ww4CMXdWofc8w2kpa6K8fyCUGpCgdjXUSHHssAtiBVuQYL+SqTtHQy0QoRxibsDEdxl
+gW7vd3v8ViTslwIfA68hze0fSFF5C8mjh4BHETt18QGwH+oQPwR+BpyORv97SBvNAsMIJ9glSGNM
+HaUkVBPEEs6wHPsOsZwp6MNfhFRzEDv5BJiPFIb5qFevcY5tQQTLoJ5fAVQire4IoCPK5zgceS4y
+iEDtgb2BzkghMdEYaYxPAwM9+48GRgM90Mi539k3IuS9n/W8S2ooFaGOBF5HH8aG15FK3R95Mf4G
+PImUhhVpNgSxrVeRGTAHOBGNutFIg/vSc2534E3UcZ7y34YqNDpPAH4NTEDhnR9YnrkE6Al8ns4r
+lMbg7Q8sIJxIoN7ZHPXuDFKNHyV9IoHMgv2RDDkJEWMG+tir0cc8xzn3LeA/gfFohHmxBilGvZDG
+9yTQDbv22g4Z/T1TewvS856DjNYpMc9dh16m1OiPWKWr1MxEhMkgWbQcsass8BvkWF6ItE4bXnWu
+zaJ3uAuxeZOdZpxzL0rlLUiPUDcC94UcmwB0QSPNxUDEfkqN5siLbsObaFRUAHciA3whGtkDEbsE
+KTcjEUHfRSzwO+fey9FI+y2SpSbGAb9I4T1SkVE3ohcxMRNpcfOc7YsJJsIMRKymVDgHfeBmSBnJ
+h1uBG5zfi9HIaYyIshoRcTOyueYjO+tY5ISuQpqqDUMpIgKehoz6JXYi3YLkwTzPvrFIkfBiHKWN
+Cr/s/O8XcU5DpI6/h+ylRYhVHoTMhFsRoQ5Fykgf5GkZidgniOUfAjyI3a11j/OMglEMoQYi4Wti
+GHBTyDX/Ztk3CdijiHZEYR0a2bZAZnukWHyHvCHbkUP5cOSpWIgCjw8697AFWTehFITrkFwajDTZ
+Jy3nPkwR3vhCCdUzpDFXoN4ThpkEZVlb4M8FtiMOrka2T19n+zTkRViEXEWXo4/cFcWhXDyP2F9L
+p43b8NtYLu5H2qXbObchn6Ht3ClIXidGIYRqg/+FXFwNPBLj+hEE3T290AuXArOAUegjTUVhl2pk
+7+1NuIZ3JzKguyCD+lbUOf/Hcu4EgobueCSXTTyHRl0iFEKoZ5HfzYubkQEZBxuA6y37ByMWkjZO
+Bv4ZqdE/Rp6L7sjNFIXlwGxyXohfoxHYB6n8B3vOfQPY13KPJ4BrjH37U4AjNymhfk/QGv8Tcvkn
+wTjsGUu3A+cmvFcY2iJ31CvIk98MGbgvEu4RN/EQcApyV4EmR2SAd4BPEeFBCkRD58/EHwlqfH1I
+mACUhFCnEhwJi4CfJnmgB8Owa0jPIO2qGDyBXDkNEMF+itTzw5CjdwcaHfkw0fl/trG/G+q0U5Hs
+a4W8F9tD7jOUnAbqYiR2F5QVcQnVELsMeSjugyyoQS9gwwzkZE2Kfsj2GYQ0rEPwp4VtRR7y55DH
+PF/716Bota0zjkAxq+lIgfqPPPe6AL9vEeQ6i4W4hLod2RUmno/7oBA8imSeid2Q5+DABPea4bRn
+DGJPUyPOHYCM4SsQYW1mg4upwD+FHHuG3KjLl8b2FdIGveiIvBp5EYdQx+MXiO7wfgexvmIxiGDA
+EGTpv0nOlROG3uhjn4LaemnM505CBL0LaYVZpBma7OhJpDx1NPZ3QjMveyC5egP5pyC9QNB1dpPl
+3gHEIdTNxvZMxDaSOFU7Iy2pgqAg34yMRhv2R5pXi5Dj9yMvwnjnvu8naJOL4c61v0Ia4kxEtDno
+o/ZG/sIrUad6Co2OueRS4yYi7/zFwO/yPO96giGQ2/I1Mp+v73QUJ/LiLPRyrxAkYhj+gEblehQ+
+/xZ5BBoitflrxForQq5fjFxN65ztSiQ72iBh/hf7ZQVhH+QiOhUZyhmnXXs4z18HvIS8Mp8a156G
+Rs1VRDudB5BjmS5C3yNO4PAN/Pz5JaRarke9Z1JEY7xoi7zLxbisapDMOhJ54pcglrGpiHvGxb1I
+82sT49zBaKT3RnIzDC8gwrr4GyFpa/mcsqcTFKKu0K0kWZL95+RnCflwADJC5yHV9iDKQySQrPwe
+4SPeiwcQoV4imrAmNzoRe+oCEN3DzTjKdCQvOiI7JGlBkNsoPlNnPyQ/xhZ5n6SY5fyP6+kfgoKJ
+URMl3kY5GuZ1VoQR6jj8wxIkZ0Au/yzhAbkwbCA3j6oYNEK+ultSuFdcfIpkatd8J3rQFXGBKPl5
+h7HdF+VlBBA2P+oyY3smOX77FbJXkhIKxBKOQxrgugKuB3mn2yKBPxmN8nLgaZKlUH+LWNloxDaX
+W86Zg2TV6Z59l5MbwbWwKRNNkfzxRisvRm6ZuoQMir7WyTlNHnjzEm04A3+Y5xvUEde6O8KUidPx
+E2klyh+va8hS94kEIlBUjvpU/J78SiwRaRvrO8fYnoCfze3pXBf18AzqGd9ZjlWSS0suNTLOc9YT
+nGSQQe/SwHLMe07WuT5ue5si7TDMQQuyHzchYx/EVr2upPMwcklMQjVDhp4X3mHZAWkzWc9DTGQQ
+MWxGX1uUAVtBcCpOKdAQGapnEPRLnoJU6M1I7tnQAH0TW1JmGKYjeyhqLtWeKJ3Mnf7zZ/yE6o24
+Wq0T1yTUifgnlC3G756v9FxjJimaqLLsa0audlLiKGcRsE1gc/c1df6ikGSSnRtAzPd++3h+f+D8
+dfa06RTEzYCgem6WyjEt6yTsysZOdtVym0naXeg7miF+Hy1MQpk6fJQLpB7p4iVju7t3w0uoSuSE
+dJFF+dj1KA/eRQqYiw4oegD4CdUZP1+di+Ya1aM8WI+I5UVtuoCXUB2Mkz4sVYvqEQpzskFn94dL
+qN0J5ih8VIKGxM3++f8KM4XtMPeHq2q3I1hpZQHpYz3y8VXi58cudqB8iSTlTzcgD4XNy9LIudea
+RK3ceag2tg9FNucml1BtCMZOSjF/qcZ5TphnYwOyIeZjT6YxsRwFEtdjJ67rmYgzk6MuwJy60w55
+4Be6hHIrdLnYQelmeecL9m0mfoWU9Z5zy+HpKDVWoOiEm9CzF6LLQpddtMZvfa9j564UEFeWpT21
+dWfjW/xsugkO0dwX3Qt/oY41FBZvqkfxMLlJJeQIVWkc3FV4+v9FmKKhAvzqedTJ9SgfTE7WBHKE
+Mmch7KrO07qAYr+dGcPLQI5QZjwmrVqz5cSeJJgdUYexm7G9A3KEMlldvvhMXcR6NEsjamqqF0l6
+vvnxolBsJzfF0BbIEepr42AhlSLrAtaifMSw6Z5eJJHDtiCoDbsRPyAaltFkJnluhByhvsJvMLZk
+11zFxs1TuBSFaMze6UUSOzFuIY59Ca8+Fvf5LYztdZAj1Cr8hlYl+ae71HV0Q8UZzaiAi2XEZ3/W
+pEgLjo15HtiLWlXizwD7BoegLqFWEnQZ7ZfgoXUVVchveKHl2HLke4yD9viTJMPwk/yn1MI2t+wA
+/JxsFU4xL5dQNQST/g9j10OYS+kp7LP2k4Ry8k1y6I2mf8bFXMs+c93Iz3A6k/tiSwiGNcJYRl2G
+LW3YxTCUmO91lSVZ7aATmtVhq3fUn2TTZNc7bTHR3tiuxmHP3h5o9q5dkVD9ic5F74rm7bqImudr
+Q3ckJl5GI/QRxMKmkEyFn0ZQ04bgN68NJHoJNc84Ke+80jqIzajSyvSIc7yzVN5HE8iSoAFKnByG
+EvrNURAHYeaDOa2nttOZhPIK14PxZyXtSjgNFYkKO9bWs31XyVvjx3SCNSdAioRXa9yAJ2/FFL5z
+jO2waftJ0c75KyeuJLwsgbeMwCSCOXWlxK9C9pvfei4e9mgS6g1juy/p4HjUO8ptm/0O1UEy8Qv8
+avCllGfdjcuwa3ugudFevObdMAll9qxepONOmoiE8JeU3z6bgAxWb/hgb/xzaJeSXqcMwwi0drEN
+DQkS6lXvhkmoD5CB6KKSeIZeHByCBPdyiq91lBTvItbrzfIZjp84b6NEmTgrEiRBFs2o/33EOb3w
+JxctReUhamEzEE2VdYDnd5K8PNu5JyGN569El3yL+5wk7fkCGfHeObWT8GttHyOhbs6tLRRjEbuf
+nOc8s9bfNIwsLRuhzFpyA1DjIXpylgnbJDaQSjsY1Vd6JeScsGsLPc9FFo2iu5ztCjTajjTueT36
+wCOQURz3vbcho/hG5KC9BM8UzxC0JlgUyywWEloQ5F38JTVvQrPQGyGjrwnhHymDvNbvEZ1y5hb2
+ABXRfdNzrAP560hUII/K/IhzonAiGtkuBqE6gjZUoTzwtmjidHP0LbYiQixHTlafphYTdyObzEU1
+hm0WVbllCP5igEvRh0vag+Pgv9HQn4BdQysV+iHW5/UozETVlAslflJ0JehKcgdFLaIqtzyBP16y
+P/b6qGngfCRML0CsyebpTgtVqFrnGuSbM90+3ZAZMQup7FFLVxSLxgRH8DZCvBZRtZBG4TcYFyC3
+0ggk6B4gN083LRvkQWSorkLqqm1lmqRoiHyAl5Ncg80iTfjvyJO9DBWq3+Qca46IWsiiZFPJlTp1
+8TCW5QTzFa06wGmcNwfgTBQOmYOGbGvkn0rKl6OwHyqS0Rl9oHMIVvHKh90QoQcgtlrKaPU2VD5o
+FPGTVm1EArnsTJ9r3qJVNQQTRR5GPexklPFTSfoW/Qrk8+qCWE816hhh3vwGSHlpg9jmM4i1TUVa
+V6lTChojubIWlSs1Y0omZiP5aM4wGYOFSC7y5W7fhj+XYh9Udfg1pKnsjT9skCZmo4/fFanK85F2
+ZRbL2IFKni5FAcJzKd3KBFFoiuTfhJDjnRC7XI1sSG/CTBb70hm1yEeo1QSrM16N2KJbd+FBgrW9
+08QsVKfvMDQV6Hn0YqPJZfxcRLhqXU7chH2lgIeQ6v5HVMfDXNHtDuyr5dQizmyIUWidCi8eQyzl
+A+Qa+QPx8+kKxSfIw9wCGaxDkWxchmTRIDT6SrYoZATGoBFiVjwbgjrVFUgmXYOKf3ijxDWEr2VS
+i7jTVq42tnsj7WQ78i4cgTzStuUQ0sbX5OrA9kaG5kT0QX6GbKOwqjJp4zHkgbiUnAeiAnXeLLJF
+H3TaOg2tRmAWTxxODCUkLqGmE/T8Dkbhix+jEdcJaVqrKF9VlhnIU5JBxnJn9CFKYZi7eAfV1c0g
+lX8lktVDka9wI3JB3Yu0z8HOdScTHHETsLiLbEiy0NfuTkPaGvs/IZextDsi2oGIaOUMyHlxNPow
+vZz/5rSiJHArMr+GOMZsRIALELvtQk6zfAcpFCZnaY3sUG88bgWaN22by+xD0oW+tmBfaqc9uYpk
+WxAhxyAvdZzVb0qBuciHdiYa3XFSnMOwF9I+eyBv+BY0au5DsuYR4PtohP0AO/ufRjBoOpAYRHJR
+yNJ51xOMrXyM3wMNuZLRW5BdlG91mVKjK2I1JkeIwovIA9MVGbZLkHa2gPgp0ZNRh/HiBmLUOndR
+zDq84wm65qcg3u1FU+ToPAb1wFQWZiwSNxC/tu2XqHhUoa6sMQR9pE+T0J9ZzBqHFyF+7MWZBGNZ
+m5GAv5ycqmrWAyw3RiHD3Sy8b0MrZIKErYgahUcJEmkmBTqdi5lVfgpBI+1c7BmjjyEePh2xk/kk
+WyAlbaxC2uoRxEtr/jkiWNiqoCbGEyyg/AnBMnuxUQyhNqLgm2lg9kOBR1vm6GlIja9C9s8Mwtfd
+KAcWIhvmr9hTjL04Br1rvoXIXiYoFpYiM6LgudHF1mlYjmyp1cb+LogQtokGHyIP+dkoh2Iterm4
+84rSxFjgKKTRdUMjJ8rJnEHsfQLBmYVtkAO5l7G/Bn0jc+2oREijoMZS1NvMKSz7oh4bNhVlMhp1
+g9DIXInYS9xq/cXiRJSI6S12/AAa7dcRrTqfj7Q+l5X1RR3T9Jx/hDhI0W6ttCqfrEBhCFty4Z+I
+dpiOQwQ7Gzl7Z6NRNgT7moFpoCFid08TXFp2O1rJpiVwLeHJKXuiuNlbyAwx2/oGMrxTidWlWaJm
+AxpZky3HLkI9sEfE9ZORUdgBKRv3IldQ6CowReA1NGKiNLDtyNlchZyqtihuY8QyzbDK42jEpubK
+KkUtobOB31j2V6EPNJno7NuPUFZSA+Sw7ISWLs8il5S5ZkhS3OPcv1OCax5BeSPtyG+4P0JQ4ysa
+pSr6NBL1KBufPxNNIB5F9FT/LApntECC+jaUmvyCc+xzZ1+SlaJHIKO7D/Y5tFE4FPkNoyZwgzS+
++yjOvxhAoZ6JuGiC5IC5PKqLjUge3EH8+kutEcu6AH8BkKXILJiJ5MYC/PLlWuc53ck/07ApsrFO
+QH68HxHuetqI5JC5GOU21DHuzPOsvCjGhZQU/ZAR2CLk+HZkFI8meU5dezRK+yAviDfFazUiWisU
+dFyEWFM7NCoboPhRFWLHjRGRDiFeqOYLpDW+hcIrw9Go82IFCnVMSfhetSgnoVzcTv5lxucioj1L
+9JzcMLhrEjZznjcI9fqJyH47HhFoK7kI8WrnmlaI8HEKgAQSJR20QfbYZfhXC/jQ2RdYcigfdgah
+QB/jHuJlxX6AfHIvI3aVZP2mXyK2OhZlI4XhYKRV9kBy9WCiJx886tw7TvZVLxRQPMuzbzaSY2Z6
+Qyh2FqFc7I/mKEV9RC+2oF75ISJgNRoNK1EmUiuk2p+FZNg2xJamIlnZAbHFg5B9c5Tzv0WMZ29H
+IfWbKcx4rUT5hcOd54JSw84jBsF2NqFc7IVyHYbgqZyfAO70FFODfR25bX6InwUlwWdo9D9OevmL
+7dC7XoPaXI2CiKG+xrpCKC96okb3J76nOm18gWy9J0lWh6IQ9ERy9DiksY7EEn6pi4RykUEj4Qyk
+RR1NsjoOSbAFsdJXkDvJjLOVA03RCOuBDH5XLm+Huk0oE3sgm+k4FPLviPyCrYnvD9yG5EsNknML
+kGCfRTIlpdQ4FoX+V6I5ZjW7EqFMtEVKgVt2rSUS2E3JeTu2oQjzNyjPezWyaRYTv1jVzkIj1Bm/
+BT6rXrJ4ayabrS8fuyvgfwEaZKHBlBaTRQAAAABJRU5ErkJggg==
+
+------=_NextPart_08c97c10977d545d95
+Content-ID: <header.html>
+Content-Disposition: inline; filename="header.html"
+Content-Transfer-Encoding: base64
+Content-Type: text/html; charset="utf-8"
+
+PGh0bWwgeG1sbnM6dj0idXJuOnNjaGVtYXMtbWljcm9zb2Z0LWNvbTp2bWwiDQp4bWxuczpvPSJ1
+cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTpvZmZpY2UiDQp4bWxuczp3PSJ1cm46c2No
+ZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTp3b3JkIg0KeG1sbnM6bT0iaHR0cDovL3NjaGVtYXMu
+bWljcm9zb2Z0LmNvbS9vZmZpY2UvMjAwNC8xMi9vbW1sIg0KeG1sbnM6bXY9Imh0dHA6Ly9tYWNW
+bWxTY2hlbWFVcmkiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy9UUi9SRUMtaHRtbDQwIj4NCg0K
+PGhlYWQ+DQo8bWV0YSBuYW1lPVRpdGxlIGNvbnRlbnQ9IiI+DQo8bWV0YSBuYW1lPUtleXdvcmRz
+IGNvbnRlbnQ9IiI+DQo8bWV0YSBodHRwLWVxdWl2PUNvbnRlbnQtVHlwZSBjb250ZW50PSJ0ZXh0
+L2h0bWw7IGNoYXJzZXQ9dXRmLTgiPg0KPG1ldGEgbmFtZT1Qcm9nSWQgY29udGVudD1Xb3JkLkRv
+Y3VtZW50Pg0KPG1ldGEgbmFtZT1HZW5lcmF0b3IgY29udGVudD0iTWljcm9zb2Z0IFdvcmQgMTUi
+Pg0KPG1ldGEgbmFtZT1PcmlnaW5hdG9yIGNvbnRlbnQ9Ik1pY3Jvc29mdCBXb3JkIDE1Ij4NCjxs
+aW5rIGlkPU1haW4tRmlsZSByZWw9TWFpbi1GaWxlIGhyZWY9Ii4uLy9fX3cvaXR1LWNvbnRyaWJ1
+dGlvbi1zYW1wbGVzL2l0dS1jb250cmlidXRpb24tc2FtcGxlcy9fc2l0ZS9kb2N1bWVudHMvY29u
+dHJpYnV0aW9uLWdlbmVyaWMvZG9jdW1lbnQuaHRtbCI+DQo8IS0tW2lmIGd0ZSBtc28gOV0+PHht
+bD4NCiA8bzpzaGFwZWRlZmF1bHRzIHY6ZXh0PSJlZGl0IiBzcGlkbWF4PSIyMDQ5Ii8+DQo8L3ht
+bD48IVtlbmRpZl0tLT4NCjwvaGVhZD4NCg0KPGJvZHkgbGFuZz1FTiBsaW5rPWJsdWUgdmxpbms9
+IiM5NTRGNzIiPg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpmb290bm90ZS1zZXBhcmF0b3In
+IGlkPWZzPg0KDQo8cCBjbGFzcz1Nc29Ob3JtYWwgc3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21h
+cmdpbi1ib3R0b206LjAwMDFwdDtsaW5lLWhlaWdodDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1H
+Qj48c3BhbiBzdHlsZT0nbXNvLXNwZWNpYWwtY2hhcmFjdGVyOmZvb3Rub3RlLXNlcGFyYXRvcic+
+PCFbaWYgIXN1cHBvcnRGb290bm90ZXNdPg0KDQo8aHIgYWxpZ249bGVmdCBzaXplPTEgd2lkdGg9
+IjMzJSI+DQoNCjwhW2VuZGlmXT48L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYg
+c3R5bGU9J21zby1lbGVtZW50OmZvb3Rub3RlLWNvbnRpbnVhdGlvbi1zZXBhcmF0b3InIGlkPWZj
+cz4NCg0KPHAgY2xhc3M9TXNvTm9ybWFsIHN0eWxlPSdtYXJnaW4tYm90dG9tOjBjbTttYXJnaW4t
+Ym90dG9tOi4wMDAxcHQ7bGluZS1oZWlnaHQ6DQpub3JtYWwnPjxzcGFuIGxhbmc9RU4tR0I+PHNw
+YW4gc3R5bGU9J21zby1zcGVjaWFsLWNoYXJhY3Rlcjpmb290bm90ZS1jb250aW51YXRpb24tc2Vw
+YXJhdG9yJz48IVtpZiAhc3VwcG9ydEZvb3Rub3Rlc10+DQoNCjxociBhbGlnbj1sZWZ0IHNpemU9
+MT4NCg0KPCFbZW5kaWZdPjwvc3Bhbj48L3NwYW4+PC9wPg0KDQo8L2Rpdj4NCg0KPGRpdiBzdHls
+ZT0nbXNvLWVsZW1lbnQ6ZW5kbm90ZS1zZXBhcmF0b3InIGlkPWVzPg0KDQo8cCBjbGFzcz1Nc29O
+b3JtYWwgc3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21hcmdpbi1ib3R0b206LjAwMDFwdDtsaW5l
+LWhlaWdodDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLXNwZWNp
+YWwtY2hhcmFjdGVyOmZvb3Rub3RlLXNlcGFyYXRvcic+PCFbaWYgIXN1cHBvcnRGb290bm90ZXNd
+Pg0KDQo8aHIgYWxpZ249bGVmdCBzaXplPTEgd2lkdGg9IjMzJSI+DQoNCjwhW2VuZGlmXT48L3Nw
+YW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYgc3R5bGU9J21zby1lbGVtZW50OmVuZG5v
+dGUtY29udGludWF0aW9uLXNlcGFyYXRvcicgaWQ9ZWNzPg0KDQo8cCBjbGFzcz1Nc29Ob3JtYWwg
+c3R5bGU9J21hcmdpbi1ib3R0b206MGNtO21hcmdpbi1ib3R0b206LjAwMDFwdDtsaW5lLWhlaWdo
+dDoNCm5vcm1hbCc+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLXNwZWNpYWwtY2hh
+cmFjdGVyOmZvb3Rub3RlLWNvbnRpbnVhdGlvbi1zZXBhcmF0b3InPjwhW2lmICFzdXBwb3J0Rm9v
+dG5vdGVzXT4NCg0KPGhyIGFsaWduPWxlZnQgc2l6ZT0xPg0KDQo8IVtlbmRpZl0+PC9zcGFuPjwv
+c3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpoZWFkZXInIGlk
+PWVoMT4NCg0KPHAgY2xhc3M9TXNvSGVhZGVyIGFsaWduPWxlZnQgc3R5bGU9J3RleHQtYWxpZ246
+bGVmdDtsaW5lLWhlaWdodDoxMi4wcHQ7DQptc28tbGluZS1oZWlnaHQtcnVsZTpleGFjdGx5Jz48
+c3BhbiBsYW5nPUVOLUdCPjwvc3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28t
+ZWxlbWVudDpoZWFkZXInIGlkPWgxPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXIgc3R5bGU9J21hcmdp
+bi1ib3R0b206MTguMHB0Jz48c3BhbiBsYW5nPUVOLUdCDQpzdHlsZT0nZm9udC1zaXplOjEwLjBw
+dDttc28tYmlkaS1mb250LXNpemU6MTEuMHB0O2ZvbnQtd2VpZ2h0Om5vcm1hbCc+DQo8L3NwYW4+
+PHNwYW4gbGFuZz1FTi1HQg0Kc3R5bGU9J2ZvbnQtd2VpZ2h0Om5vcm1hbCc+PG86cD48L286cD48
+L3NwYW4+PC9wPg0KDQo8L2Rpdj4NCg0KPGRpdiBzdHlsZT0nbXNvLWVsZW1lbnQ6Zm9vdGVyJyBp
+ZD1lZjE+DQoNCjxwIGNsYXNzPU1zb0Zvb3RlciBzdHlsZT0nbWFyZ2luLXRvcDoxMi4wcHQ7bGlu
+ZS1oZWlnaHQ6MTIuMHB0O21zby1saW5lLWhlaWdodC1ydWxlOg0KZXhhY3RseSc+PC9wPg0KDQo8
+L2Rpdj4NCg0KPGRpdiBzdHlsZT0nbXNvLWVsZW1lbnQ6aGVhZGVyJyBpZD1laDI+DQoNCjxwIGNs
+YXNzPU1zb0hlYWRlcj48c3BhbiBsYW5nPUVOLUdCPi0gPC9zcGFuPjwhLS1baWYgc3VwcG9ydEZp
+ZWxkc10+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWJl
+Z2luJz48L3NwYW4+PHNwYW4NCnN0eWxlPSdtc28tc3BhY2VydW46eWVzJz7CoDwvc3Bhbj5QQUdF
+PHNwYW4gc3R5bGU9J21zby1zcGFjZXJ1bjp5ZXMnPsKgIDwvc3Bhbj5cKg0KTUVSR0VGT1JNQVQg
+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLXNlcGFyYXRvcic+PC9zcGFuPjwvc3Bhbj48
+IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnll
+cyc+Mjwvc3Bhbj48L3NwYW4+PCEtLVtpZiBzdXBwb3J0RmllbGRzXT48c3Bhbg0KbGFuZz1FTi1H
+Qj48c3BhbiBzdHlsZT0nbXNvLWVsZW1lbnQ6ZmllbGQtZW5kJz48L3NwYW4+PC9zcGFuPjwhW2Vu
+ZGlmXS0tPjxzcGFuDQpsYW5nPUVOLUdCPiAtPC9zcGFuPjwvcD4NCg0KPHAgY2xhc3M9TXNvSGVh
+ZGVyPjxzcGFuIGxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1uby1wcm9vZjp5ZXMnPklUVS1U
+IFNHIDE3LUMzMDAwPC9zcGFuPjwvc3Bhbj48L3A+DQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdt
+c28tZWxlbWVudDpoZWFkZXInIGlkPWVoMmw+DQoNCjxwIGNsYXNzPU1zb0hlYWRlcj48c3BhbiBs
+YW5nPUVOLUdCPi0gPC9zcGFuPjwhLS1baWYgc3VwcG9ydEZpZWxkc10+PHNwYW4NCmxhbmc9RU4t
+R0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWJlZ2luJz48L3NwYW4+PHNwYW4NCnN0
+eWxlPSdtc28tc3BhY2VydW46eWVzJz7CoDwvc3Bhbj5QQUdFPHNwYW4gc3R5bGU9J21zby1zcGFj
+ZXJ1bjp5ZXMnPsKgIDwvc3Bhbj5cKg0KTUVSR0VGT1JNQVQgPHNwYW4gc3R5bGU9J21zby1lbGVt
+ZW50OmZpZWxkLXNlcGFyYXRvcic+PC9zcGFuPjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bhbg0KbGFu
+Zz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnllcyc+Mjwvc3Bhbj48L3NwYW4+PCEt
+LVtpZiBzdXBwb3J0RmllbGRzXT48c3Bhbg0KbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLWVs
+ZW1lbnQ6ZmllbGQtZW5kJz48L3NwYW4+PC9zcGFuPjwhW2VuZGlmXS0tPjxzcGFuDQpsYW5nPUVO
+LUdCPiAtPC9zcGFuPjwvcD4NCjxwIGNsYXNzPU1zb0hlYWRlcj48c3BhbiBsYW5nPUVOLUdCPjxz
+cGFuIHN0eWxlPSdtc28tbm8tcHJvb2Y6eWVzJz5JVFUtVCBTRyAxNy1DMzAwMDwvc3Bhbj48L3Nw
+YW4+PC9wPg0KDQoNCjwvZGl2Pg0KDQo8ZGl2IHN0eWxlPSdtc28tZWxlbWVudDpoZWFkZXInIGlk
+PWgyPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFuZz1FTi1HQj4tIDwvc3Bhbj48IS0t
+W2lmIHN1cHBvcnRGaWVsZHNdPjxzcGFuDQpsYW5nPUVOLUdCPjxzcGFuIHN0eWxlPSdtc28tZWxl
+bWVudDpmaWVsZC1iZWdpbic+PC9zcGFuPjxzcGFuDQpzdHlsZT0nbXNvLXNwYWNlcnVuOnllcyc+
+wqA8L3NwYW4+UEFHRTxzcGFuIHN0eWxlPSdtc28tc3BhY2VydW46eWVzJz7CoCA8L3NwYW4+XCoN
+Ck1FUkdFRk9STUFUIDxzcGFuIHN0eWxlPSdtc28tZWxlbWVudDpmaWVsZC1zZXBhcmF0b3InPjwv
+c3Bhbj48L3NwYW4+PCFbZW5kaWZdLS0+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21z
+by1uby1wcm9vZjp5ZXMnPjI8L3NwYW4+PC9zcGFuPjwhLS1baWYgc3VwcG9ydEZpZWxkc10+PHNw
+YW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1lbGVtZW50OmZpZWxkLWVuZCc+PC9zcGFu
+Pjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1FTi1HQj4gLTwvc3Bhbj48L3A+DQo8cCBj
+bGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFuZz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29m
+Onllcyc+SVRVLVQgU0cgMTctQzMwMDA8L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxk
+aXYgc3R5bGU9J21zby1lbGVtZW50OmhlYWRlcicgaWQ9aDJsPg0KDQo8cCBjbGFzcz1Nc29IZWFk
+ZXI+PHNwYW4gbGFuZz1FTi1HQj4tIDwvc3Bhbj48IS0tW2lmIHN1cHBvcnRGaWVsZHNdPjxzcGFu
+DQpsYW5nPUVOLUdCPjxzcGFuIHN0eWxlPSdtc28tZWxlbWVudDpmaWVsZC1iZWdpbic+PC9zcGFu
+PjxzcGFuDQpzdHlsZT0nbXNvLXNwYWNlcnVuOnllcyc+wqA8L3NwYW4+UEFHRTxzcGFuIHN0eWxl
+PSdtc28tc3BhY2VydW46eWVzJz7CoCA8L3NwYW4+XCoNCk1FUkdFRk9STUFUIDxzcGFuIHN0eWxl
+PSdtc28tZWxlbWVudDpmaWVsZC1zZXBhcmF0b3InPjwvc3Bhbj48L3NwYW4+PCFbZW5kaWZdLS0+
+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5bGU9J21zby1uby1wcm9vZjp5ZXMnPjI8L3NwYW4+
+PC9zcGFuPjwhLS1baWYgc3VwcG9ydEZpZWxkc10+PHNwYW4NCmxhbmc9RU4tR0I+PHNwYW4gc3R5
+bGU9J21zby1lbGVtZW50OmZpZWxkLWVuZCc+PC9zcGFuPjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bh
+bg0KbGFuZz1FTi1HQj4gLTwvc3Bhbj48L3A+DQo8cCBjbGFzcz1Nc29IZWFkZXI+PHNwYW4gbGFu
+Zz1FTi1HQj48c3BhbiBzdHlsZT0nbXNvLW5vLXByb29mOnllcyc+SVRVLVQgU0cgMTctQzMwMDA8
+L3NwYW4+PC9zcGFuPjwvcD4NCg0KPC9kaXY+DQoNCjxkaXYgc3R5bGU9J21zby1lbGVtZW50Omhl
+YWRlcicgaWQ9ZmgyPg0KDQo8cCBjbGFzcz1Nc29IZWFkZXI+PC9wPg0KDQo8L2Rpdj4NCg0KPGRp
+diBzdHlsZT0nbXNvLWVsZW1lbnQ6aGVhZGVyJyBpZD1maDJsPg0KDQo8cCBjbGFzcz1Nc29IZWFk
+ZXI+PC9wPg0KDQo8L2Rpdj4NCg0KDQoNCg0KPC9ib2R5Pg0KDQo8L2h0bWw+DQo=
+
+------=_NextPart_08c97c10977d545d95--

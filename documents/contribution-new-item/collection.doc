@@ -1,7 +1,7 @@
 MIME-Version: 1.0
-Content-Type: multipart/related; boundary="----=_NextPart_dab037b3.8b05.41b1"
+Content-Type: multipart/related; boundary="----=_NextPart_8e8e59834854480811"
 
-------=_NextPart_dab037b3.8b05.41b1
+------=_NextPart_8e8e59834854480811
 Content-ID: <collection.htm>
 Content-Disposition: inline; filename="collection.htm"
 Content-Type: text/html; charset="utf-8"
@@ -113,8 +113,8 @@ p.MsoNormal, li.MsoNormal, div.MsoNormal {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -132,8 +132,8 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph {
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -151,8 +151,8 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -170,8 +170,8 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -189,8 +189,8 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
   /* do not put in margin-left, it is specific to list level */
   mso-add-space: auto;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ansi-language: EN-AU;
   mso-fareast-language: EN-US;
 }
@@ -204,7 +204,7 @@ p.MsoCommentText, li.MsoCommentText, div.MsoCommentText {
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -218,10 +218,9 @@ p.MsoHeader, li.MsoHeader, div.MsoHeader {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-          
   font-size: 9pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -235,10 +234,9 @@ p.MsoHeaderLandscape, li.MsoHeaderLandscape, div.MsoHeaderLandscape {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-          
   font-size: 9pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -258,7 +256,7 @@ p.MsoFooter, li.MsoFooter, div.MsoFooter {
   text-autospace: none;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -278,7 +276,7 @@ p.MsoFooterLandscape, li.MsoFooterLandscape, div.MsoFooterLandscape {
   text-autospace: none;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -301,8 +299,8 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   margin-left: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-bidi-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
@@ -426,9 +424,9 @@ p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
   mso-fareast-language: EN-US;
@@ -458,7 +456,7 @@ span.MsoPlaceholderText {
   mso-style-noshow: yes;
   mso-style-priority: 99;
   mso-style-unhide: no;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: "Times New Roman";
   mso-hansi-font-family: "Times New Roman";
   color: gray;
@@ -489,9 +487,9 @@ p.MsoRMPane, li.MsoRMPane, div.MsoRMPane {
   margin: 0cm;
   margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: SimSun;
   mso-fareast-theme-font: minor-fareast;
   mso-ansi-language: EN-GB;
@@ -536,12 +534,11 @@ h1, .h1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-          
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-font-kerning: 0pt;
@@ -572,12 +569,11 @@ p.supertitle {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-          
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -602,8 +598,8 @@ h1.Section3 {
   text-autospace: none;
   font-size: 14pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -628,10 +624,10 @@ p.h1Preface {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-font-kerning: 0pt;
@@ -663,8 +659,8 @@ h1.Annex, .h1Annex {
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-font-kerning: 0pt;
   mso-ansi-language: EN-GB;
@@ -684,7 +680,7 @@ h1.Annex {
   mso-style-parent: "Heading 1";
   mso-style-link: "Heading 2 Char";
   mso-style-next: Normal;
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 39.7pt;
@@ -697,11 +693,11 @@ h1.Annex {
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   font-weight: bold;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-ansi-language: EN-GB;
@@ -717,7 +713,7 @@ h2, .h2 {
   mso-style-parent: "Heading 1";
   mso-style-link: "Heading 2 Char";
   mso-style-next: Normal;
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 39.7pt;
@@ -729,10 +725,10 @@ h2, .h2 {
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
   mso-ansi-language: EN-GB;
@@ -763,12 +759,12 @@ h3, .h3 {
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 39.7pt 59.55pt 79.4pt 99.25pt;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -800,12 +796,12 @@ h4, .h4 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -837,11 +833,11 @@ h5, .h5 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   font-weight: bold;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   color: black;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
@@ -873,13 +869,13 @@ h6, .h6 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   mso-hyphenate: none;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   color: black;
   font-weight: bold;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   mso-bidi-font-weight: normal;
@@ -909,9 +905,9 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -938,9 +934,9 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -967,9 +963,9 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -991,9 +987,9 @@ p.MsoIndex1, li.MsoIndex1, div.MsoIndex1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1013,9 +1009,9 @@ p.MsoIndex2, li.MsoIndex2, div.MsoIndex2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1035,9 +1031,9 @@ p.MsoIndex3, li.MsoIndex3, div.MsoIndex3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
@@ -1058,11 +1054,11 @@ p.MsoToc1, li.MsoToc1, div.MsoToc1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1085,11 +1081,11 @@ p.MsoToc2, li.MsoToc2, div.MsoToc2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1112,11 +1108,11 @@ p.MsoToc3, li.MsoToc3, div.MsoToc3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -1137,11 +1133,11 @@ p.MsoToc4, li.MsoToc4, div.MsoToc4 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1162,11 +1158,11 @@ p.MsoToc5, li.MsoToc5, div.MsoToc5 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1187,11 +1183,11 @@ p.MsoToc6, li.MsoToc6, div.MsoToc6 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1212,11 +1208,11 @@ p.MsoToc7, li.MsoToc7, div.MsoToc7 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1237,11 +1233,11 @@ p.MsoToc8, li.MsoToc8, div.MsoToc8 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1262,11 +1258,11 @@ p.MsoToc9, li.MsoToc9, div.MsoToc9 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1299,11 +1295,11 @@ p.MsoFootnoteText, li.MsoFootnoteText, div.MsoFootnoteText {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 11.0pt;
+  font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -1318,12 +1314,12 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText {
   margin-bottom: 6pt;
   margin-left: 0cm;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1335,10 +1331,10 @@ span.Heading1Char {
   mso-style-parent: "";
   mso-style-link: "Heading 1";
   mso-ansi-font-size: 13pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1352,11 +1348,11 @@ span.Heading2Char {
   mso-style-locked: yes;
   mso-style-parent: "";
   mso-style-link: "Heading 2";
-  mso-ansi-font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  mso-ansi-font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-ascii-font-family: Cambria;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1371,10 +1367,10 @@ span.Heading3Char {
   mso-style-parent: "";
   mso-style-link: "Heading 3";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1389,10 +1385,10 @@ span.Heading4Char {
   mso-style-parent: "";
   mso-style-link: "Heading 4";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1407,10 +1403,10 @@ span.Heading5Char {
   mso-style-parent: "";
   mso-style-link: "Heading 5";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1425,10 +1421,10 @@ span.Heading6Char {
   mso-style-parent: "";
   mso-style-link: "Heading 6";
   mso-ansi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-ascii-font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-hansi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-ascii-font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -1447,9 +1443,9 @@ p.Tablebody, li.Tablebody, div.Tablebody {
   mso-pagination: widow-orphan;
   font-size: 10pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -1458,19 +1454,19 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-style-unhide: no;
   margin-top: 0in;
   margin-right: 0in;
-  margin-bottom: 12.0pt;
+  margin-bottom: 12pt;
   margin-left: 0in;
   text-align: left;
   page-break-after: avoid;
   mso-pagination: none;
   mso-hyphenate: none;
   mso-layout-grid-align: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
   font-weight: bold;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-fareast-language: EN-US;
 }
 
@@ -1501,8 +1497,8 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   text-indent: 0cm;
   mso-ansi-font-size: 14pt;
   mso-bidi-font-size: 14pt;
-  font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1513,7 +1509,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1524,7 +1520,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1535,7 +1531,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1546,7 +1542,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1557,7 +1553,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1569,7 +1565,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l0:level8 {
   mso-level-reset-level: level2;
@@ -1579,7 +1575,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l0:level9 {
   mso-level-number-format: roman-lower;
@@ -1588,7 +1584,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1 {
   mso-list-id: 866942648;
@@ -1601,7 +1597,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 21.6pt;
   text-indent: -21.6pt;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1612,7 +1608,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1623,7 +1619,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1634,7 +1630,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1645,7 +1641,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1656,7 +1652,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-font-weight: bold;
   mso-ansi-font-style: normal;
 }
@@ -1666,7 +1662,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1:level8 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8";
@@ -1674,7 +1670,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 @list l1:level9 {
   mso-level-text: "%1.%2.%3.%4.%5.%6.%7.%8.%9";
@@ -1682,7 +1678,7 @@ p.TOCTitle, li.TOCTitle, div.TOCTitle {
   mso-level-number-position: left;
   margin-left: 0cm;
   text-indent: 0cm;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
 }
 /* ordered list */
 @list l2 {
@@ -1979,7 +1975,7 @@ table.MsoNormalTable {
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 ol {
@@ -2028,6 +2024,61 @@ p.Sourcecode .nb, p.Sourcecode .bp {
 }
 p.Sourcecode .nt {
   color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+p.Sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+p.Sourcecode .esc {
+  color: #009C00;
+}
+p.Sourcecode .m, p.Sourcecode .mb, p.Sourcecode .mf, p.Sourcecode .mh, p.Sourcecode .mi, p.Sourcecode .il, p.Sourcecode .mo, p.Sourcecode .mx, p.Sourcecode .l {
+  color: #C34E00;
+}
+p.Sourcecode .dl {
+  color: #009C00;
+}
+p.Sourcecode .n, p.Sourcecode .na, p.Sourcecode .nc, p.Sourcecode .nd, p.Sourcecode .ne, p.Sourcecode .nf, p.Sourcecode .fm, p.Sourcecode .ni, p.Sourcecode .nl, p.Sourcecode .nn, p.Sourcecode .no, p.Sourcecode .nx, p.Sourcecode .py, p.Sourcecode .nv, p.Sourcecode .vc, p.Sourcecode .vg, p.Sourcecode .vi, p.Sourcecode .vm {
+  color: #007575;
+}
+p.Sourcecode .o, p.Sourcecode .ow {
+  font-weight: bold;
+}
+p.Sourcecode .p, p.Sourcecode .pi, p.Sourcecode .g, p.Sourcecode .x {
+  color: #444444;
+}
+p.Sourcecode .ge {
+  font-style: italic;
+}
+p.Sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+p.Sourcecode .gs {
+  font-weight: bold;
+}
+p.Sourcecode .gh, p.Sourcecode .gu, p.Sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+p.Sourcecode .gd {
+  color: #FF0000;
+}
+p.Sourcecode .gi {
+  color: #009C00;
+}
+p.Sourcecode .gl, p.Sourcecode .go, p.Sourcecode .gt {
+  color: #808080;
+}
+p.Sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
 }
 
 
@@ -2107,8 +2158,8 @@ p.Sourcecode, li.Sourcecode, div.Sourcecode, pre.Sourcecode, pre {
   text-align: left;
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
-  font-size: 10.0pt;
-  font-family: "Courier New",monospace;
+  font-size: 10pt;
+  font-family: "Courier New", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -2125,8 +2176,8 @@ p.pseudocode, li.pseudocode, div.pseudocode {
   text-align: left;
   mso-pagination: widow-orphan;
   tab-stops: 45.8pt 91.6pt 137.4pt 183.2pt 229pt 274.8pt 320.6pt 366.4pt 412.2pt 458pt 503.8pt 549.6pt 595.4pt 641.2pt 687pt 732.8pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Courier New";
   mso-ansi-language: EN-GB;
@@ -2147,8 +2198,8 @@ p.annex_obligation, li.annex_obligation, div.annex_obligation {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   mso-fareast-font-family: "Times New Roman";
   mso-ansi-language: EN-US;
 }
@@ -2168,11 +2219,11 @@ p.Biblio, li.Biblio, div.Biblio, p.NormRef, li.NormRef, div.NormRef {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2180,7 +2231,7 @@ p.FigureTitle {
   mso-style-unhide: no;
   mso-style-qformat: yes;
   mso-style-parent: "";
-  margin-top: 12.0pt;
+  margin-top: 12pt;
   margin-right: 0cm;
   margin-bottom: 6pt;
   margin-left: 0cm;
@@ -2191,11 +2242,11 @@ p.FigureTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2215,11 +2266,11 @@ p.SourceTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2239,11 +2290,11 @@ p.AdmonitionTitle, p.RecommendationTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2263,11 +2314,11 @@ p.TableTitle, p.ListTitle {
   punctuation-wrap: simple;
   text-autospace: none;
   font-weight: bold;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2287,14 +2338,14 @@ p.Note, div.Note, li.Note {
   punctuation-wrap: simple;
   text-autospace: none;
   mso-bidi-font-size: 10pt;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Note, div.Note, li.Note {
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 p.TableFootnote, div.TableFootnote, li.TableFootnote {
@@ -2311,11 +2362,11 @@ p.TableFootnote, div.TableFootnote, li.TableFootnote {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 11.0pt;
+  font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2331,8 +2382,8 @@ p.FooterQP, li.FooterQP, div.FooterQP {
   text-autospace: none;
   font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -2350,8 +2401,8 @@ p.FooterQPLandscape, li.FooterQPLandscape, div.FooterQPLandscape {
   text-autospace: none;
   font-size: 11pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -2370,8 +2421,8 @@ p.FirstFooter, li.FirstFooter, div.FirstFooter {
   mso-pagination: widow-orphan;
   font-size: 8pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2397,9 +2448,9 @@ p.ANNEX, li.ANNEX, div.ANNEX {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: JA;
   font-weight: bold;
@@ -2422,10 +2473,10 @@ p.Normalaftertitle, li.Normalaftertitle, div.Normalaftertitle {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2445,9 +2496,9 @@ p.BiblioTitle, li.BiblioTitle, div.BiblioTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2462,13 +2513,13 @@ p.Definition, li.Definition, div.Definition {
   margin-bottom: 6pt;
   margin-left: 0cm;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2490,9 +2541,9 @@ p.ForewordTitle, li.ForewordTitle, div.ForewordTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2516,9 +2567,9 @@ p.IntroTitle, li.IntroTitle, div.IntroTitle {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   page-break-before: always;
@@ -2541,9 +2592,9 @@ p.TitlePageSubhead, li.TitlePageSubhead, div.TitlePageSubhead {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2556,15 +2607,15 @@ p.Terms, li.Terms, div.Terms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2576,15 +2627,15 @@ p.AltTerms, li.AltTerms, div.AltTerms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2596,15 +2647,15 @@ p.DeprecatedTerms, li.DeprecatedTerms, div.DeprecatedTerms {
   mso-style-next: Definition;
   margin: 0cm;
   margin-bottom: 0.0001pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   mso-hyphenate: none;
   tab-stops: 20.15pt;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2618,16 +2669,16 @@ p.TermNum, li.TermNum, div.TermNum {
   margin-right: 0cm;
   margin-bottom: 0cm;
   margin-left: 0cm;
-  line-height: 12.0pt;
+  line-height: 12pt;
   text-align: justify;
   text-justify: inter-ideograph;
   mso-pagination: widow-orphan;
   page-break-after: avoid;
   tab-stops: 20.15pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-bidi-font-weight: normal;
 }
@@ -2650,9 +2701,9 @@ p.zzContents, li.zzContents, div.zzContents {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2668,15 +2719,15 @@ p.zzCopyright, li.zzCopyright {
   margin-bottom: 6pt;
   margin-left: 14.2pt;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt 25.7pt 481.15pt;
   padding: 0cm;
   mso-padding-alt: 1pt 4pt 1pt 4pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2722,9 +2773,9 @@ p.zzSTDTitle, li.zzSTDTitle, div.zzSTDTitle {
   tab-stops: 20.15pt;
   font-size: 16pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   mso-bidi-font-weight: normal;
@@ -2746,9 +2797,9 @@ p.zzSTDTitle1, li.zzSTDTitle1, div.zzSTDTitle1 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   text-align: left;
   font-weight: bold;
@@ -2771,9 +2822,9 @@ p.zzSTDTitle2, li.zzSTDTitle2, div.zzSTDTitle2 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-weight: bold;
   text-align: center;
@@ -2796,9 +2847,9 @@ p.zzSTDTitle3, li.zzSTDTitle3, div.zzSTDTitle3 {
   tab-stops: 20.15pt;
   font-size: 14pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   font-style: italic;
   text-align: center;
@@ -2812,17 +2863,17 @@ p.Quote, li.Quote, div.Quote {
   margin-bottom: 0cm;
   margin-left: 36pt;
   text-align: justify;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
 p.Quote, li.Quote {
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
 }
 
 p.QuoteAttribution {
@@ -2832,13 +2883,13 @@ p.QuoteAttribution {
   margin-right: 36pt;
   margin-bottom: 0cm;
   margin-left: 36pt;
-  line-height: 12.0pt;
+  line-height: 12pt;
   mso-pagination: widow-orphan;
   tab-stops: 20.15pt;
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2855,13 +2906,13 @@ p.Admonition, li.Admonition, div.Admonition {
   mso-border-themecolor: accent1;
   padding: 0cm;
   mso-padding-alt: 10pt 10pt 10pt 10pt;
-  mso-ascii-font-family: "Times New Roman",serif;
+  mso-ascii-font-family: "Times New Roman", serif;
   mso-ascii-theme-font: minor-latin;
-  mso-fareast-font-family: "Times New Roman",serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-fareast-theme-font: minor-fareast;
-  mso-hansi-font-family: "Times New Roman",serif;
+  mso-hansi-font-family: "Times New Roman", serif;
   mso-hansi-theme-font: minor-latin;
-  mso-bidi-font-family: "Times New Roman",serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-bidi-theme-font: minor-bidi;
   color: #4472C4;
   mso-themecolor: accent1;
@@ -2869,8 +2920,8 @@ p.Admonition, li.Admonition, div.Admonition {
 }
 
 p.Admonition, li.Admonition {
-  font-size: 12.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 12pt;
+  font-family: "Times New Roman", serif;
   font-style: italic;
 }
 
@@ -2886,7 +2937,7 @@ p.Code, li.Code, div.Code {
   tab-stops: 20.15pt;
   font-size: 9pt;
   mso-bidi-font-size: 11pt;
-  font-family: "Courier New",monospace;
+  font-family: "Courier New", monospace;
   mso-fareast-font-family: Calibri;
   mso-bidi-font-family: "Source Sans Pro";
   mso-ansi-language: EN-GB;
@@ -2906,11 +2957,11 @@ p.Formula, li.Formula, div.Formula {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
-  mso-bidi-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
+  mso-bidi-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
 }
 
@@ -2936,10 +2987,10 @@ p.enumlev1, li.enumlev1, div.enumlev1 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2961,10 +3012,10 @@ p.enumlev2, li.enumlev2, div.enumlev2 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -2986,10 +3037,10 @@ p.enumlev3, li.enumlev3, div.enumlev3 {
   mso-layout-grid-align: none;
   punctuation-wrap: simple;
   text-autospace: none;
-  font-size: 12.0pt;
+  font-size: 12pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
 }
@@ -3008,8 +3059,8 @@ p.RecNo, li.RecNo, div.RecNo {
   text-autospace: none;
   font-size: 14pt;
   mso-bidi-font-size: 10pt;
-  font-family: "Times New Roman",serif;
-  mso-fareast-font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
+  mso-fareast-font-family: "Times New Roman", serif;
   mso-ansi-language: EN-GB;
   mso-fareast-language: EN-US;
   font-weight: bold;
@@ -3018,13 +3069,13 @@ p.RecNo, li.RecNo, div.RecNo {
 
 p.boilerplateHdr {
   text-align: center;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   font-size: 11pt;
 }
 
 p.boilerplate {
-  font-family: "Times New Roman",serif;
-  font-size: 11.0pt;
+  font-family: "Times New Roman", serif;
+  font-size: 11pt;
   text-align: justify;
   margin-top: 6pt;
   margin-bottom: 0pt;
@@ -3032,7 +3083,7 @@ p.boilerplate {
 
 p.draftwarningHdr {
   text-align: center;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
   font-weight: bold;
   font-size: 16pt;
   font-style: italic;
@@ -3066,10 +3117,7 @@ div.WordSection1 {
   margin: 54.45pt 54.45pt 54.45pt 54.45pt;
   mso-header-margin: 24.1pt;
   mso-footer-margin: 24.1pt;
-
   mso-page-numbers: roman-lower 1;
-
-
   mso-even-header: url(cid:header.html) eh2;
   mso-header: url(cid:header.html) h2;
   mso-even-footer: url(cid:header.html) ef2;
@@ -3113,9 +3161,7 @@ div.WordSection2 {
   margin: 2cm 2cm 2cm 2cm;
   mso-header-margin: 1cm;
   mso-footer-margin: 1cm;
-
   mso-page-numbers: 1;
-
   mso-even-header: url(cid:header.html) eh2;
   mso-header: url(cid:header.html) h2;
   mso-even-footer: url(cid:header.html) ef3;
@@ -3172,8 +3218,8 @@ table.MsoISOTable, table.MsoISOTableBig {
   mso-yfti-tbllook: 480;
   mso-border-insideh: 0.75pt solid windowtext;
   mso-border-insidev: 0.75pt solid windowtext;
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 table.MsoISOTable th, table.MsoISOTableBig th {
@@ -3194,7 +3240,7 @@ table.MsoNormalTable th, table.MsoNormalTable td {
 }
 
 table.MsoISOTable p, table.MsoISOTableBig p {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 table.MsoTableGrid {
@@ -3212,7 +3258,7 @@ table.MsoTableGrid {
   mso-para-margin-bottom: 0.0001pt;
   mso-pagination: widow-orphan;
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 div.formula, div.formula p {
@@ -3231,7 +3277,7 @@ body {
 
 .coverpage_techcommittee {
   text-align: center;
-  font-size: 12.0pt;
+  font-size: 12pt;
 }
 
 .coverpage_docstage {
@@ -3262,7 +3308,7 @@ a.TableFootnoteRef, span.TableFootnoteRef {
 }
 
 aside {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 .example-title {
@@ -3276,7 +3322,7 @@ p.example, li.example, div.example, td.example {
 
 p.example, li.example, td.example {
   font-size: 10pt;
-  font-family: "Times New Roman",serif;
+  font-family: "Times New Roman", serif;
 }
 
 div.example {
@@ -3300,11 +3346,11 @@ div.example p.MsoListParagraph {
 }
 
 div.Note p.MsoListParagraph {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 div.Note span.stem {
-  font-size: 11.0pt;
+  font-size: 11pt;
 }
 
 div.Note p.Sourcecode, div.Note pre.Sourcecode {
@@ -3313,13 +3359,13 @@ div.Note p.Sourcecode, div.Note pre.Sourcecode {
 }
 
 div.Note table.dl {
-  font-size: 11.0pt;
+  font-size: 11pt;
   margin-left: 1cm;
 }
 
 span.note_label, span.example_label, td.example_label, td.note_label {
-  font-size: 11.0pt;
-  font-family: "Times New Roman",serif;
+  font-size: 11pt;
+  font-family: "Times New Roman", serif;
 }
 
 table.dl {
@@ -3327,7 +3373,7 @@ table.dl {
   width: 95%;
   mso-table-layout-alt: auto;
   margin-right: 0cm;
-  margin-bottom: 11.0pt;
+  margin-bottom: 11pt;
   margin-left: 0cm;
 }
 
@@ -3344,10 +3390,10 @@ table.biblio td {
 
 
 </div>
-  <div><a name="_07f12c44-a4f8-9bf8-fe13-98e09edf75e6_SG17-C661" id="_07f12c44-a4f8-9bf8-fe13-98e09edf75e6_SG17-C661"></a>
+  <div><a name="_e27cee36-2f26-511c-7df2-526517c49376_SG17-C661" id="_e27cee36-2f26-511c-7df2-526517c49376_SG17-C661"></a>
     <p class="h1Preface"></p>
     <div align="center" class="table_container">
-      <table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;" width="100%"><a name="_53f2d66f-351d-5ce7-6486-0b1a823d5e26_SG17-C661" id="_53f2d66f-351d-5ce7-6486-0b1a823d5e26_SG17-C661"></a>
+      <table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;" width="100%"><a name="_be27f6c0-d927-e189-d31b-744c14ab3231_SG17-C661" id="_be27f6c0-d927-e189-d31b-744c14ab3231_SG17-C661"></a>
         <colgroup>
           <col width="11.8%"/>
           <col width="41.2%"/>
@@ -3356,13 +3402,13 @@ table.biblio td {
         <thead>
           <tr>
             <th rowspan="3" valign="top" style="font-weight:bold;border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:avoid;" width="11.8%">
-              <img src="cid:77e17b15-b1ba-41ff-b643-dcae336ee596.png" height="56" width="56"/>
+              <img src="cid:e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png" height="56" width="56"/>
             </th>
             <td rowspan="3" valign="top" style="border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;mso-border-bottom-alt:solid windowtext 1.5pt;page-break-after:avoid;" width="41.2%"><p style="font-size:8pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid" class="MsoNormal">INTERNATIONAL TELECOMMUNICATION UNION</p>
 <p class="bureau_big" style="font-size:13pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid"><b>TELECOMMUNICATION</b><br/><b>STANDARDIZATION BUREAU</b><br/><b>OF ITU</b></p>
 <p style="font-size:10pt;margin-top:6pt;margin-bottom:0pt;;page-break-after:avoid" class="MsoNormal">STUDY PERIOD 2024&#x2013;2026</p></td>
             <th valign="top" align="right" style="font-weight:bold;border-top:solid windowtext 1.5pt;mso-border-top-alt:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;mso-border-bottom-alt:solid windowtext 1.0pt;page-break-after:avoid;" width="47.0%">
-              <p style="font-size:16pt;;text-align: right;page-break-after:avoid" class="MsoNormal">SG 17-C3000</p>
+              <p style="font-size:16pt;;text-align: right;page-break-after:avoid" class="MsoNormal">ITU-T SG 17-C3000</p>
             </th>
           </tr>
           <tr>
@@ -3428,7 +3474,7 @@ Canada</td>
 </div>
       <div class="WordSection3">
   <div><a name="specific_contents_SG17-C661" id="specific_contents_SG17-C661"></a>
-    <h1>1.<span style="mso-tab-count:1">&#xA0; </span>Specific contents: could be introduction or something more substantive</h1>
+    <h1>1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Specific contents: could be introduction or something more substantive</h1>
     <p class="MsoNormal"><a name="_4b7c886a-3566-1da0-7015-c76c25ed93ed_SG17-C661" id="_4b7c886a-3566-1da0-7015-c76c25ed93ed_SG17-C661"></a>[Your text starts here.</p>
     <p class="MsoNormal"><a name="_cb19b076-50da-e24c-6428-3d2e4a2700de_SG17-C661" id="_cb19b076-50da-e24c-6428-3d2e4a2700de_SG17-C661"></a>Before submitting this document:</p>
     <div class="ul_wrap">
@@ -3477,7 +3523,7 @@ Canada</td>
     </div>
     <div class="figure"><a name="_57ffffbf-fc45-f84f-a7c7-5cc6caf864fd_SG17-C661" id="_57ffffbf-fc45-f84f-a7c7-5cc6caf864fd_SG17-C661"></a>
 
-<p class="figure" style="page-break-after:avoid;"><img src="cid:e8a055d5-37fc-4924-a9ce-01672c8a93c6.png" height="179" width="443"/></p><p class="FigureTitle" style="text-align:center;">Figure 1&#xA0;&#x2014; Example of a figure</p></div>
+<p class="figure" style="page-break-after:avoid;"><img src="cid:91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png" height="179" width="443"/></p><p class="FigureTitle" style="text-align:center;">Figure 1&#xA0;&#x2014; Example of a figure</p></div>
   </div>
   <p class="MsoNormal">
     <br clear="all" style="mso-special-character:line-break;page-break-before:always"/>
@@ -3487,10 +3533,10 @@ Canada</td>
       <b>Annex A</b>
       <br/>
       <br/>
-      <b>A.13 justification for proposed draft new  SG 17-C3000 &#x201C;Template for ITU New Item Contribution&#x201D;</b>
+      <b>A.13 justification for proposed draft new  ITU-T SG 17-C3000 &#x201C;Template for ITU New Item Contribution&#x201D;</b>
     </h1>
     <p class="annex_obligation">(This annex forms an integral part of this Contribution.)</p>
-    <p style="display:none;" class="variant-title-toc">Annex A<span style="mso-tab-count:1">&#xA0; </span>A.13 justification for proposed draft new  SG 17-C3000 &#x201C;Template for ITU New Item Contribution&#x201D;</p>
+    <p style="display:none;" class="variant-title-toc">Annex A<span style="mso-tab-count:1">&#xA0; </span>A.13 justification for proposed draft new  ITU-T SG 17-C3000 &#x201C;Template for ITU New Item Contribution&#x201D;</p>
     <div align="center" class="table_container">
       <table class="MsoISOTable" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;border-spacing:0;border-width:1px;" width="100%"><a name="_d4e8a27d-ddc9-4451-9066-502c5c005b3f_SG17-C661" id="_d4e8a27d-ddc9-4451-9066-502c5c005b3f_SG17-C661"></a>
         <colgroup>
@@ -3594,87 +3640,87 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
   </p>
   <div class="TOC"><a name="_79bda703-4de4-e387-3f90-33444dda93f0_ITU_G.650" id="_79bda703-4de4-e387-3f90-33444dda93f0_ITU_G.650"></a><p class="zzContents">Table of Contents</p><p style="tab-stops:right 17.0cm" class="MsoNormal"><span style="mso-tab-count:1">&#xA0; </span><b>Page</b></p><p class="MsoToc1"><span lang="EN-GB" xml:lang="EN-GB"><span style="mso-element:field-begin"></span><span style="mso-spacerun:yes">&#xA0;</span>TOC \o "1-2" \h \z \u <span style="mso-element:field-separator"></span></span>
 <span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc421622667">1. Scope<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000001">1<span class="fmt-clause-delim">.</span> Scope<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc421622667 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000001 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc763570953">2. References<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000002">2<span class="fmt-clause-delim">.</span> References<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc763570953 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000002 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc688097793">3. Definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000003">3<span class="fmt-clause-delim">.</span> Definitions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc688097793 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000003 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc079742717">3.1. Terms defined elsewhere<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000004">3.1<span class="fmt-clause-delim">.</span> Terms defined elsewhere<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc079742717 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000004 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc160604004">3.2. Terms defined in this recommendation<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000005">3.2<span class="fmt-clause-delim">.</span> Terms defined in this recommendation<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc160604004 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000005 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc965632929">4. Abbreviations and acronyms<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000006">4<span class="fmt-clause-delim">.</span> Abbreviations and acronyms<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc965632929 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000006 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc524248217">5. Conventions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000007">5<span class="fmt-clause-delim">.</span> Conventions<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc524248217 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000007 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc701685514">6. Clause 6 of the Recommendation<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000008">6<span class="fmt-clause-delim">.</span> Clause 6 of the Recommendation<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc701685514 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000008 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc407850344">6.1. General<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000009">6.1<span class="fmt-clause-delim">.</span> General<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc407850344 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000009 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc2"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc381349243">6.2. Data models<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000010">6.2<span class="fmt-clause-delim">.</span> Data models<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc381349243 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000010 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc846120169">
+<a href="#_Toc000000011">
   <b>Annex A</b>
    
    
@@ -3682,12 +3728,12 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
 <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc846120169 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000011 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc836669192">
+<a href="#_Toc000000012">
   <b>Appendix I</b>
    
    
@@ -3695,15 +3741,15 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
 <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc836669192 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000012 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
 <p class="MsoToc1"><span class="MsoHyperlink"><span lang="EN-GB" style="mso-no-proof:yes" xml:lang="EN-GB">
-<a href="#_Toc767141474">Bibliography<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
+<a href="#_Toc000000013">Bibliography<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-tab-count:1 dotted">. </span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">
 <span style="mso-element:field-begin"></span></span>
-<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc767141474 \h </span>
+<span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"> PAGEREF _Toc000000013 \h </span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-separator"></span></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB">1</span>
   <span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"></span><span lang="EN-GB" class="MsoTocTextSpan" xml:lang="EN-GB"><span style="mso-element:field-end"></span></span></a></span></span></p>
 
@@ -3727,7 +3773,7 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
   ITU-T W.3000 (fictitious)</p>
   <p class="zzSTDTitle2">Template for an ITU Recommendation or other document, which is the subject matter of a Revision Contribution</p>
   <div><a name="_e4ec6f05-9421-3874-afce-a715bdfcae70_ITU_G.650" id="_e4ec6f05-9421-3874-afce-a715bdfcae70_ITU_G.650"></a>
-    <h1>1.<span style="mso-tab-count:1">&#xA0; </span>Scope</h1>
+    <h1>1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Scope</h1>
     <p class="MsoNormal"><a name="_944f2752-857c-cf03-31a5-a2a7ceda2c9c_ITU_G.650" id="_944f2752-857c-cf03-31a5-a2a7ceda2c9c_ITU_G.650"></a>This Recommendation provides a set of common, coherent and portable signal processing tools to facilitate the development of speech and audio coding algorithms, in particular within the standardization environment, where the following situations often happen:</p>
     <div class="ul_wrap">
       <p style="mso-list:l3 level1 lfo2;" class="MsoListParagraphCxSpFirst"><a name="_cffb0b15-81ea-5cf5-a62e-fcca33f054e3_ITU_G.650" id="_cffb0b15-81ea-5cf5-a62e-fcca33f054e3_ITU_G.650"></a>experimental results generated with different software tools may not be directly compared;
@@ -3742,7 +3788,7 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
     </div>
   </div>
   <div>
-    <h1>2.<span style="mso-tab-count:1">&#xA0; </span>References</h1>
+    <h1>2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>References</h1>
     <table class="biblio" border="0">
       <tbody>
         <tr>
@@ -3750,17 +3796,17 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
             <p class="MsoNormal"><a name="_8990d08f-344a-a8c8-e9a2-aff975b00acc_ITU_G.650" id="_8990d08f-344a-a8c8-e9a2-aff975b00acc_ITU_G.650"></a>The following ITU-T Recommendations and other references contain provisions which, through reference in this text, constitute provisions of this Recommendation. At the time of publication, the editions indicated were valid. All Recommendations and other references are subject to revision; users of this Recommendation are therefore encouraged to investigate the possibility of applying the most recent edition of the Recommendations and other references listed below. A list of the currently valid ITU-T Recommendations is regularly published. The reference to a document within this Recommendation does not give it, as a stand-alone document, the status of a Recommendation.</p>
           </td>
         </tr>
-        <tr class="NormRef"><a name="iso3166_ITU_G.650" id="iso3166_ITU_G.650"></a>
-          <td style="vertical-align:top">[ISO&#xA0;3166&#x2011;1]</td>
-          <td>ISO&#xA0;3166-1, <i>Codes for the representation of names of countries and their subdivisions&#x2009;&#x2014;&#x2009;Part 1: Country code</i>, Fourth edition.</td>
-        </tr>
         <tr class="NormRef"><a name="h780_ITU_G.650" id="h780_ITU_G.650"></a>
           <td style="vertical-align:top">[ITU&#x2011;T&#xA0;H.780]</td>
-          <td>Recommendation ITU-T&#xA0;H.780, [NO INFORMATION AVAILABLE].</td>
+          <td>Recommendation ITU-T&#xA0;H.780, INTERNATIONAL TELECOMMUNICATION UNION (ITU-T). <i>ITU-T&#xA0;H.780 Digital signage: Service requirements and IPTV-based architecture</i>.</td>
         </tr>
         <tr class="NormRef"><a name="p56_ITU_G.650" id="p56_ITU_G.650"></a>
           <td style="vertical-align:top">[ITU&#x2011;T&#xA0;P.56]</td>
-          <td>Recommendation ITU-T&#xA0;P.56, [NO INFORMATION AVAILABLE].</td>
+          <td>Recommendation ITU-T&#xA0;P.56, INTERNATIONAL TELECOMMUNICATION UNION (ITU-T). <i>ITU-T&#xA0;P.56 Objective measurement of active speech level</i>.</td>
+        </tr>
+        <tr class="NormRef"><a name="iso3166_ITU_G.650" id="iso3166_ITU_G.650"></a>
+          <td style="vertical-align:top">[ISO&#xA0;3166&#x2011;1]</td>
+          <td>ISO&#xA0;3166-1, INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO). <i>ISO&#xA0;3166-1 Codes for the representation of names of countries and their subdivisions&#x2009;&#x2014;&#x2009;Part 1: Country code</i>.</td>
         </tr>
         <tr class="NormRef"><a name="xmlschema_ITU_G.650" id="xmlschema_ITU_G.650"></a>
           <td style="vertical-align:top">[W3C&#xA0;XMLSchema]</td>
@@ -3770,10 +3816,10 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
     </table>
   </div>
   <div><a name="_0cedd963-6b61-8509-5cd0-670c71851ff3_ITU_G.650" id="_0cedd963-6b61-8509-5cd0-670c71851ff3_ITU_G.650"></a>
-    <h1>3.<span style="mso-tab-count:1">&#xA0; </span>Definitions</h1>
-    <div><a name="_62f93c85-2d30-6b66-efbd-eb5265f09002_ITU_G.650" id="_62f93c85-2d30-6b66-efbd-eb5265f09002_ITU_G.650"></a><h2>3.1.<span style="mso-tab-count:1">&#xA0; </span>Terms defined elsewhere</h2>
+    <h1>3<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Definitions</h1>
+    <div><a name="_62f93c85-2d30-6b66-efbd-eb5265f09002_ITU_G.650" id="_62f93c85-2d30-6b66-efbd-eb5265f09002_ITU_G.650"></a><h2>3.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Terms defined elsewhere</h2>
 <p class="MsoNormal"><a name="_2cb75602-135c-f103-a832-9261baf496e1_ITU_G.650" id="_2cb75602-135c-f103-a832-9261baf496e1_ITU_G.650"></a>This Recommendation uses the following terms defined elsewhere:</p>
-<div><a name="term-playlist_ITU_G.650" id="term-playlist_ITU_G.650"></a><p class="TermNum"><a name="term-playlist_ITU_G.650" id="term-playlist_ITU_G.650"></a><b>3.1.1.<span style="mso-tab-count:1">&#xA0; </span><b>playlist</b>:</b>Composed of a list of contents.</p>
+<div><a name="term-playlist_ITU_G.650" id="term-playlist_ITU_G.650"></a><p class="TermNum"><a name="term-playlist_ITU_G.650" id="term-playlist_ITU_G.650"></a><b>3.1.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span><b>playlist</b>:</b>Composed of a list of contents.</p>
 
 
 
@@ -3781,25 +3827,25 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
 
  <div class="Note"><a name="_21e7b54a-4d58-f9e9-71b2-d37151671eea_ITU_G.650" id="_21e7b54a-4d58-f9e9-71b2-d37151671eea_ITU_G.650"></a><p class="Note"><span class="termnote_label">NOTE &#x2013; </span>This data is created and provided by digital service providers.</p></div></div>
 
-<div><a name="term-metadata_ITU_G.650" id="term-metadata_ITU_G.650"></a><p class="TermNum"><a name="term-metadata_ITU_G.650" id="term-metadata_ITU_G.650"></a><b>3.1.2.<span style="mso-tab-count:1">&#xA0; </span><b>metadata</b>:</b>Structured information that pertains to the identity of users, systems, services, processes, resources, information or other entities.</p>
+<div><a name="term-metadata_ITU_G.650" id="term-metadata_ITU_G.650"></a><p class="TermNum"><a name="term-metadata_ITU_G.650" id="term-metadata_ITU_G.650"></a><b>3.1.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span><b>metadata</b>:</b>Structured information that pertains to the identity of users, systems, services, processes, resources, information or other entities.</p>
 
 
 
  </div>
 </div>
-    <div><a name="_b8f059cb-30ab-f1b2-947d-b7cf07152e19_ITU_G.650" id="_b8f059cb-30ab-f1b2-947d-b7cf07152e19_ITU_G.650"></a><h2>3.2.<span style="mso-tab-count:1">&#xA0; </span>Terms defined in this recommendation</h2>
+    <div><a name="_b8f059cb-30ab-f1b2-947d-b7cf07152e19_ITU_G.650" id="_b8f059cb-30ab-f1b2-947d-b7cf07152e19_ITU_G.650"></a><h2>3.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Terms defined in this recommendation</h2>
 <p class="MsoNormal"><a name="_e5a3a498-5d65-3b79-729e-f4f7bff7eac2_ITU_G.650" id="_e5a3a498-5d65-3b79-729e-f4f7bff7eac2_ITU_G.650"></a>This Recommendation defines the following terms:</p>
-<div><a name="term-region_ITU_G.650" id="term-region_ITU_G.650"></a><p class="TermNum"><a name="term-region_ITU_G.650" id="term-region_ITU_G.650"></a><b>3.2.1.<span style="mso-tab-count:1">&#xA0; </span><b>region</b>:</b>A partial area of the screen layout to be a content displayed.</p>
+<div><a name="term-region_ITU_G.650" id="term-region_ITU_G.650"></a><p class="TermNum"><a name="term-region_ITU_G.650" id="term-region_ITU_G.650"></a><b>3.2.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span><b>region</b>:</b>A partial area of the screen layout to be a content displayed.</p>
 
  </div>
 
-<div><a name="term-screen-layout_ITU_G.650" id="term-screen-layout_ITU_G.650"></a><p class="TermNum"><a name="term-screen-layout_ITU_G.650" id="term-screen-layout_ITU_G.650"></a><b>3.2.2.<span style="mso-tab-count:1">&#xA0; </span><b>screen layout</b>:</b>A composition of one or moreregions to be content displayed.</p>
+<div><a name="term-screen-layout_ITU_G.650" id="term-screen-layout_ITU_G.650"></a><p class="TermNum"><a name="term-screen-layout_ITU_G.650" id="term-screen-layout_ITU_G.650"></a><b>3.2.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span><b>screen layout</b>:</b>A composition of one or moreregions to be content displayed.</p>
 
  </div>
 </div>
   </div>
   <div class="Symbols"><a name="_4c4750d0-551f-48c3-e494-849fa4facba8_ITU_G.650" id="_4c4750d0-551f-48c3-e494-849fa4facba8_ITU_G.650"></a>
-    <h1>4.<span style="mso-tab-count:1">&#xA0; </span>Abbreviations and acronyms</h1>
+    <h1>4<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Abbreviations and acronyms</h1>
     <p class="MsoNormal"><a name="_9b554fa8-d000-11a8-1624-1c04abd8c71c_ITU_G.650" id="_9b554fa8-d000-11a8-1624-1c04abd8c71c_ITU_G.650"></a>This Recommendation uses the following abbreviations and acronyms:</p>
     <div align="center" class="table_container">
       <table class="dl" style="mso-table-anchor-horizontal:column;mso-table-overlap:never;"><a name="_57d50085-dda1-eed0-b5f3-5bf8e8a246a5_ITU_G.650" id="_57d50085-dda1-eed0-b5f3-5bf8e8a246a5_ITU_G.650"></a>
@@ -3828,7 +3874,7 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
     </div>
   </div>
   <div><a name="_5d31d3a6-90bc-16c4-346a-2bb1db7ef247_ITU_G.650" id="_5d31d3a6-90bc-16c4-346a-2bb1db7ef247_ITU_G.650"></a>
-    <h1>5.<span style="mso-tab-count:1">&#xA0; </span>Conventions</h1>
+    <h1>5<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Conventions</h1>
     <p class="MsoNormal"><a name="_42b2c587-05da-5ddf-d8cf-e5643a77ceae_ITU_G.650" id="_42b2c587-05da-5ddf-d8cf-e5643a77ceae_ITU_G.650"></a>This Recommendation follows the notation described in clause 6 of <a href="#h780_ITU_G.650">[ITU-T&#xA0;H.780]</a>. The notation is used in this Recommendation to facilitate the specification of the corresponding schema:</p>
     <div class="ul_wrap">
       <p style="mso-list:l3 level1 lfo3;" class="MsoListParagraphCxSpFirst"><a name="_e4478342-cedf-b8cd-058d-0c83d4db8590_ITU_G.650" id="_e4478342-cedf-b8cd-058d-0c83d4db8590_ITU_G.650"></a><i>Definition/Semantics</i>: definition and semantics of the element / attribute along with notes and value domain;
@@ -3878,12 +3924,12 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
     </div>
   </div>
   <div><a name="content_ITU_G.650" id="content_ITU_G.650"></a>
-    <h1>6.<span style="mso-tab-count:1">&#xA0; </span>Clause 6 of the Recommendation</h1>
-    <div><a name="general_ITU_G.650" id="general_ITU_G.650"></a><h2>6.1.<span style="mso-tab-count:1">&#xA0; </span>General</h2>
+    <h1>6<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Clause 6 of the Recommendation</h1>
+    <div><a name="general_ITU_G.650" id="general_ITU_G.650"></a><h2>6.1<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>General</h2>
 
 <p class="MsoNormal"><a name="_150cb856-cf56-f1f5-88c2-acda8fff3f69_ITU_G.650" id="_150cb856-cf56-f1f5-88c2-acda8fff3f69_ITU_G.650"></a>Here's where you place your main content.</p>
 </div>
-    <div><a name="_413883bc-68e4-3c53-bb18-531f4e70f628_ITU_G.650" id="_413883bc-68e4-3c53-bb18-531f4e70f628_ITU_G.650"></a><h2>6.2.<span style="mso-tab-count:1">&#xA0; </span>Data models</h2>
+    <div><a name="_413883bc-68e4-3c53-bb18-531f4e70f628_ITU_G.650" id="_413883bc-68e4-3c53-bb18-531f4e70f628_ITU_G.650"></a><h2>6.2<span class="fmt-clause-delim">.</span><span style="mso-tab-count:1">&#xA0; </span>Data models</h2>
 
 <p class="MsoNormal"><a name="_9574e25c-fb68-3b85-e779-a7ad85dc940e_ITU_G.650" id="_9574e25c-fb68-3b85-e779-a7ad85dc940e_ITU_G.650"></a>The following data models are used by other data models specified in this document.</p>
 </div>
@@ -3923,21 +3969,21 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
     <h1 class="Section3">Bibliography</h1>
     <table class="biblio" border="0">
       <tbody>
+        <tr class="Biblio"><a name="x1255_ITU_G.650" id="x1255_ITU_G.650"></a>
+          <td style="vertical-align:top">[ITU&#x2011;T&#xA0;X.1255]</td>
+          <td>Recommendation ITU-T&#xA0;X.1255, INTERNATIONAL TELECOMMUNICATION UNION (ITU-T). <i>ITU-T&#xA0;X.1255 Framework for discovery of identity management information</i>.</td>
+        </tr>
         <tr class="Biblio"><a name="iso19136_ITU_G.650" id="iso19136_ITU_G.650"></a>
           <td style="vertical-align:top">[ISO&#xA0;19136]</td>
-          <td>ISO&#xA0;19136, <i>Geographic information&#x2009;&#x2014;&#x2009;Geography Markup Language (GML)</i>, First edition.</td>
+          <td>ISO&#xA0;19136, INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO). <i>ISO&#xA0;19136 Geographic information&#x2009;&#x2014;&#x2009;Geography Markup Language (GML)</i>.</td>
         </tr>
         <tr class="Biblio"><a name="iso8601-1_ITU_G.650" id="iso8601-1_ITU_G.650"></a>
           <td style="vertical-align:top">[ISO&#xA0;8601&#x2011;1]</td>
-          <td>ISO&#xA0;8601-1, <i>Date and time&#x2009;&#x2014;&#x2009;Representations for information interchange&#x2009;&#x2014;&#x2009;Part 1: Basic rules</i>, First edition.</td>
+          <td>ISO&#xA0;8601-1, INTERNATIONAL ORGANIZATION FOR STANDARDIZATION (ISO). <i>ISO&#xA0;8601-1 Date and time&#x2009;&#x2014;&#x2009;Representations for information interchange&#x2009;&#x2014;&#x2009;Part 1: Basic rules</i>.</td>
         </tr>
         <tr class="Biblio"><a name="rfc5646_ITU_G.650" id="rfc5646_ITU_G.650"></a>
           <td style="vertical-align:top">[IETF&#xA0;RFC&#xA0;5646]</td>
-          <td>IETF&#xA0;RFC&#xA0;5646 (2009), <i>Tags for Identifying Languages</i>.</td>
-        </tr>
-        <tr class="Biblio"><a name="x1255_ITU_G.650" id="x1255_ITU_G.650"></a>
-          <td style="vertical-align:top">[ITU&#x2011;T&#xA0;X.1255]</td>
-          <td>Recommendation ITU-T&#xA0;X.1255, [NO INFORMATION AVAILABLE].</td>
+          <td>IETF&#xA0;RFC&#xA0;5646 (2009), INTERNET ENGINEERING TASK FORCE (IETF). <i>IETF&#xA0;RFC&#xA0;5646 Tags for Identifying Languages</i>. 2009. https://doi.org/DOI&#xA0;10.17487/RFC5646.</td>
         </tr>
       </tbody>
     </table>
@@ -3949,7 +3995,7 @@ Canada, E-mail<span style="mso-tab-count:1">&#xA0; </span>x@example.com
 </html>
 
 
-------=_NextPart_dab037b3.8b05.41b1
+------=_NextPart_8e8e59834854480811
 Content-ID: <filelist.xml>
 Content-Disposition: inline; filename="filelist.xml"
 Content-Transfer-Encoding: base64
@@ -3958,14 +4004,148 @@ Content-Type: application/xml
 PHhtbCB4bWxuczpvPSJ1cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTpvZmZpY2UiPgog
 ICAgICAgIDxvOk1haW5GaWxlIEhSZWY9Ii4uLy9fX3cvaXR1LWNvbnRyaWJ1dGlvbi1zYW1wbGVz
 L2l0dS1jb250cmlidXRpb24tc2FtcGxlcy9fc2l0ZS9kb2N1bWVudHMvY29udHJpYnV0aW9uLW5l
-dy1pdGVtL2NvbGxlY3Rpb24uaHRtIi8+ICA8bzpGaWxlIEhSZWY9Ijc3ZTE3YjE1LWIxYmEtNDFm
-Zi1iNjQzLWRjYWUzMzZlZTU5Ni5wbmciLz4KICA8bzpGaWxlIEhSZWY9ImU4YTA1NWQ1LTM3ZmMt
-NDkyNC1hOWNlLTAxNjcyYzhhOTNjNi5wbmciLz4KICA8bzpGaWxlIEhSZWY9ImZpbGVsaXN0Lnht
-bCIvPgogIDxvOkZpbGUgSFJlZj0iaGVhZGVyLmh0bWwiLz4KPC94bWw+Cg==
+dy1pdGVtL2NvbGxlY3Rpb24uaHRtIi8+ICA8bzpGaWxlIEhSZWY9IjkxYWQ2MmNlYzM0NzE0OTZh
+NjY1ZTdjYjcyMGU0MDIwYzNiNDRhOTUwN2ZmYzNmNGIxNDRhMWJjNDg3OTY3OTkucG5nIi8+CiAg
+PG86RmlsZSBIUmVmPSJlMmRiMzY1NjU4ODhhMzBkMzhlMzU5OWQ3ZTAzMDc3YmE0M2RiMjEzZjMy
+MTZhMDI1NDlhMDY2MWYxNTlhMWI4LnBuZyIvPgogIDxvOkZpbGUgSFJlZj0iZmlsZWxpc3QueG1s
+Ii8+CiAgPG86RmlsZSBIUmVmPSJoZWFkZXIuaHRtbCIvPgo8L3htbD4K
 
-------=_NextPart_dab037b3.8b05.41b1
-Content-ID: <77e17b15-b1ba-41ff-b643-dcae336ee596.png>
-Content-Disposition: inline; filename="77e17b15-b1ba-41ff-b643-dcae336ee596.png"
+------=_NextPart_8e8e59834854480811
+Content-ID: <91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png>
+Content-Disposition: inline; filename="91ad62cec3471496a665e7cb720e4020c3b44a9507ffc3f4b144a1bc48796799.png"
+Content-Transfer-Encoding: base64
+Content-Type: image/png
+
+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
+
+------=_NextPart_8e8e59834854480811
+Content-ID: <e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png>
+Content-Disposition: inline; filename="e2db36565888a30d38e3599d7e03077ba43db213f3216a02549a0661f159a1b8.png"
 Content-Transfer-Encoding: base64
 Content-Type: image/png
 
@@ -4076,7 +4256,7 @@ RR1NsjoOSbAFsdJXkDvJjLOVA03RCOuBDH5XLm+Huk0oE3sgm+k4FPLviPyCrYnvD9yG5EsNknML
 kGCfRTIlpdQ4FoX+V6I5ZjW7EqFMtEVKgVt2rSUS2E3JeTu2oQjzNyjPezWyaRYTv1jVzkIj1Bm/
 BT6rXrJ4ayabrS8fuyvgfwEaZKHBlBaTRQAAAABJRU5ErkJggg==
 
-------=_NextPart_dab037b3.8b05.41b1
+------=_NextPart_8e8e59834854480811
 Content-ID: <header.html>
 Content-Disposition: inline; filename="header.html"
 Content-Transfer-Encoding: base64
@@ -4292,137 +4472,4 @@ bGVtZW50OmZpZWxkLWVuZCc+PC9zcGFuPjwvc3Bhbj48IVtlbmRpZl0tLT48c3Bhbg0KbGFuZz1F
 Ti1HQiBzdHlsZT0nZm9udC13ZWlnaHQ6bm9ybWFsJz48bzpwPjwvbzpwPjwvc3Bhbj48L3A+DQo8
 L2Rpdj4NCg0KDQoNCjwvYm9keT4NCg0KPC9odG1sPg0K
 
-------=_NextPart_dab037b3.8b05.41b1
-Content-ID: <e8a055d5-37fc-4924-a9ce-01672c8a93c6.png>
-Content-Disposition: inline; filename="e8a055d5-37fc-4924-a9ce-01672c8a93c6.png"
-Content-Transfer-Encoding: base64
-Content-Type: image/png
-
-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
-
-------=_NextPart_dab037b3.8b05.41b1--
+------=_NextPart_8e8e59834854480811--

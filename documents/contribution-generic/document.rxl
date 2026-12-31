@@ -1,6 +1,6 @@
 <bibdata type="standard">
 <title language="en" type="main">Template for ITU General Contribution</title>
-<docidentifier type="ITU" primary="true">SG 17-C3000</docidentifier><docidentifier type="ITU-lang">SG 17-C3000-E</docidentifier><docidentifier type="ITU-lang-long">SG 17-C3000-E</docidentifier><docnumber>3000</docnumber><date type="published"><on>2050-02-28</on></date><contributor><role type="author"/><organization>
+<docidentifier type="ITU" primary="true">ITU-T SG 17-C3000</docidentifier><docidentifier type="ITU-lang">ITU-T SG 17-C3000-E</docidentifier><docidentifier type="ITU-lang-long">ITU-T SG 17-C3000-E</docidentifier><docnumber>3000</docnumber><date type="published"><on>2050-02-28</on></date><contributor><role type="author"/><organization>
 <name>International Telecommunication Union</name>
 <abbreviation>ITU</abbreviation></organization></contributor><contributor><role type="author"/><person>
 <name><completename>Fred Flintstone</completename></name>
@@ -18,7 +18,7 @@
 
 </abstract><status><stage>draft</stage></status><copyright><from>2026</from><owner><organization>
 <name>International Telecommunication Union</name>
-<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword>Authoring</keyword><keyword>metanorma</keyword><keyword>technical-report</keyword><keyword>template</keyword><ext><doctype>contribution</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>3000</docnumber></structuredidentifier><question><identifier>Q10/17</identifier>
+<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword><vocab>Authoring</vocab></keyword><keyword><vocab>metanorma</vocab></keyword><keyword><vocab>technical-report</vocab></keyword><keyword><vocab>template</vocab></keyword><ext><doctype>contribution</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>3000</docnumber></structuredidentifier><question><identifier>Q10/17</identifier>
 <name>Identity management and telebiometrics architecture and mechanisms</name>
 </question><question><identifier>Q11/17</identifier>
 <name>Generic technologies (such as Directory, PKI, formal languages, object identifiers) to support secure applications</name>

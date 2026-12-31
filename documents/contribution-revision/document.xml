@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.8.12" schema-version="v2.1.6" flavor="itu" document_suffix="SG17-C662">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.9.14" schema-version="v2.3.0" flavor="itu" document_suffix="SG17-C662">
 <bibdata type="standard">
 <title language="en" type="main">Template for ITU Revision Contribution</title>
-<docidentifier type="ITU" primary="true">SG 17-C3000</docidentifier><docidentifier type="ITU-lang">SG 17-C3000-E</docidentifier><docidentifier type="ITU-lang-long">SG 17-C3000-E</docidentifier><docnumber>3000</docnumber><date type="published"><on>2050-02-28</on></date><contributor><role type="author"/><organization>
+<docidentifier type="ITU" primary="true">ITU-T SG 17-C3000</docidentifier><docidentifier type="ITU-lang">ITU-T SG 17-C3000-E</docidentifier><docidentifier type="ITU-lang-long">ITU-T SG 17-C3000-E</docidentifier><docnumber>3000</docnumber><date type="published"><on>2050-02-28</on></date><contributor><role type="author"/><organization>
 <name>International Telecommunication Union</name>
 <abbreviation>ITU</abbreviation></organization></contributor><contributor><role type="author"/><person>
 <name><completename>Fred Flintstone</completename></name>
@@ -20,13 +20,13 @@
 
 </abstract><status><stage>draft</stage></status><copyright><from>2026</from><owner><organization>
 <name>International Telecommunication Union</name>
-<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword>Authoring</keyword><keyword>metanorma</keyword><keyword>technical-report</keyword><keyword>template</keyword><ext><doctype>contribution</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>3000</docnumber></structuredidentifier><question><identifier>Q10/17</identifier>
+<abbreviation>ITU</abbreviation></organization></owner></copyright><keyword><vocab>Authoring</vocab></keyword><keyword><vocab>metanorma</vocab></keyword><keyword><vocab>technical-report</vocab></keyword><keyword><vocab>template</vocab></keyword><ext><doctype>contribution</doctype><flavor>itu</flavor><structuredidentifier><bureau>T</bureau><docnumber>3000</docnumber></structuredidentifier><question><identifier>Q10/17</identifier>
 <name>Identity management and telebiometrics architecture and mechanisms</name>
 </question><question><identifier>Q11/17</identifier>
 <name>Generic technologies (such as Directory, PKI, formal languages, object identifiers) to support secure applications</name>
 </question><ip-notice-received>false</ip-notice-received><studyperiod><start>2024</start><end>2026</end></studyperiod><meeting>Focus Group on Vehicular Multimedia meeting</meeting><meeting-place>Geneva</meeting-place><meeting-date><from>2000-01-01</from><to>2000-01-02</to></meeting-date><source>Source</source>
 </ext></bibdata><metanorma-extension><semantic-metadata><stage-published>false</stage-published></semantic-metadata>
-<presentation-metadata><document-scheme>current</document-scheme><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>2</doc-toc-heading-levels><pdf-toc-heading-levels>2</pdf-toc-heading-levels></presentation-metadata></metanorma-extension>
+<presentation-metadata><document-scheme>current</document-scheme><output-extensions>xml,html,doc,pdf,rxl</output-extensions><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>2</doc-toc-heading-levels><pdf-toc-heading-levels>2</pdf-toc-heading-levels></presentation-metadata></metanorma-extension>
 <boilerplate><copyright-statement>
 
 <clause id="_537c66a5-bf9f-d8c0-d319-1508d8fcf739_SG17-C662" inline-header="false" obligation="normative"><p id="_fba7b69c-d8d9-e7a4-11c9-e47687ab5966_SG17-C662">© ITU 2026</p>
